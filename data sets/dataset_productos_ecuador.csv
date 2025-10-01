@@ -1,0 +1,1001 @@
+fecha,ciudad,region,tienda,producto,categoria,unidad_medida,precio_regular,descuento,precio_final,unidades_vendidas,ingreso_total,metodo_pago,temporada_alta,mes,dia_semana
+2024-01-01,Loja,Sierra,TUTI,Huevos blancos,Lacteos,docena,11.05,0.0,11.05,33,364.65,Efectivo,False,1,Monday
+2024-01-01,Quito,Sierra,TUTI,Arroz superior,Granos,libra,10.41,0.0,10.41,22,229.02,Transferencia,False,1,Monday
+2024-01-01,Machala,Costa,TIA,Azucar blanca,Endulzantes,libra,8.01,0.0,8.01,43,344.43,Tarjeta credito,False,1,Monday
+2024-01-01,Loja,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,2.76,0.0,2.76,6,16.56,Tarjeta debito,False,1,Monday
+2024-01-01,Quito,Sierra,AKI,Cebolla blanca,Frutas/Verduras,libra,14.65,0.0,14.65,11,161.15,Tarjeta credito,False,1,Monday
+2024-01-01,Guayaquil,Costa,TIA,Platano verde,Frutas/Verduras,libra,3.71,0.15,3.15,70,220.5,Efectivo,False,1,Monday
+2024-01-01,Portoviejo,Costa,Supermaxi,Shampoo,Cuidado personal,unidad,6.45,0.05,6.13,15,91.95,Tarjeta debito,False,1,Monday
+2024-01-02,Machala,Costa,TIA,Cafe instantaneo,Bebidas,frasco,6.24,0.05,5.93,36,213.48,Efectivo,False,1,Tuesday
+2024-01-02,Loja,Sierra,AKI,Agua mineral,Bebidas,botella,1.5,0.15,1.27,48,60.96,Transferencia,False,1,Tuesday
+2024-01-02,Quito,Sierra,TIA,Aguacate hass,Frutas/Verduras,unidad,8.9,0.15,7.57,52,393.64,Tarjeta credito,False,1,Tuesday
+2024-01-02,Portoviejo,Costa,TIA,Atun enlatado,Enlatados,unidad,8.13,0.0,8.13,63,512.19,Tarjeta debito,False,1,Tuesday
+2024-01-02,Loja,Sierra,AKI,Gaseosa Coca-Cola,Bebidas,botella,13.22,0.0,13.22,59,779.98,Efectivo,False,1,Tuesday
+2024-01-02,Portoviejo,Costa,TIA,Arroz superior,Granos,libra,4.02,0.1,3.62,21,76.02,Tarjeta debito,False,1,Tuesday
+2024-01-02,Manta,Costa,AKI,Azucar blanca,Endulzantes,libra,8.63,0.1,7.77,32,248.64,Tarjeta debito,False,1,Tuesday
+2024-01-02,Cuenca,Sierra,AKI,Aguacate hass,Frutas/Verduras,unidad,7.13,0.05,6.77,14,94.78,Transferencia,False,1,Tuesday
+2024-01-02,Machala,Costa,TUTI,Pan de molde,Panaderia,unidad,5.73,0.0,5.73,43,246.39,Tarjeta debito,False,1,Tuesday
+2024-01-02,Loja,Sierra,TIA,Arroz superior,Granos,libra,3.88,0.0,3.88,49,190.12,Tarjeta credito,False,1,Tuesday
+2024-01-02,Machala,Costa,AKI,Atun enlatado,Enlatados,unidad,2.31,0.0,2.31,61,140.91,Tarjeta debito,False,1,Tuesday
+2024-01-03,Ambato,Sierra,TIA,Platano verde,Frutas/Verduras,libra,0.97,0.0,0.97,58,56.26,Tarjeta debito,False,1,Wednesday
+2024-01-03,Loja,Sierra,AKI,Galletas de soda,Galletas,paquete,12.61,0.0,12.61,65,819.65,Efectivo,False,1,Wednesday
+2024-01-03,Cuenca,Sierra,Supermaxi,Shampoo,Cuidado personal,unidad,14.34,0.0,14.34,14,200.76,Efectivo,False,1,Wednesday
+2024-01-03,Manta,Costa,TIA,Papel higienico,Limpieza,paquete,1.17,0.15,0.99,63,62.37,Efectivo,False,1,Wednesday
+2024-01-03,Quito,Sierra,Supermaxi,Papel higienico,Limpieza,paquete,15.9,0.15,13.52,37,500.24,Tarjeta credito,False,1,Wednesday
+2024-01-03,Machala,Costa,AKI,Queso fresco,Lacteos,libra,7.6,0.1,6.84,25,171.0,Tarjeta credito,False,1,Wednesday
+2024-01-03,Cuenca,Sierra,Supermaxi,Jabon de lavanderia,Limpieza,unidad,5.53,0.0,5.53,61,337.33,Tarjeta credito,False,1,Wednesday
+2024-01-03,Quito,Sierra,TIA,Platano verde,Frutas/Verduras,libra,4.12,0.05,3.91,78,304.98,Tarjeta credito,False,1,Wednesday
+2024-01-03,Loja,Sierra,Supermaxi,Shampoo,Cuidado personal,unidad,4.37,0.0,4.37,65,284.05,Tarjeta credito,False,1,Wednesday
+2024-01-03,Machala,Costa,Supermaxi,Aceite de girasol,Aceites,litro,8.24,0.0,8.24,62,510.88,Efectivo,False,1,Wednesday
+2024-01-03,Portoviejo,Costa,AKI,Papel higienico,Limpieza,paquete,2.22,0.0,2.22,68,150.96,Efectivo,False,1,Wednesday
+2024-01-03,Quito,Sierra,TIA,Papel higienico,Limpieza,paquete,1.42,0.0,1.42,33,46.86,Transferencia,False,1,Wednesday
+2024-01-03,Manta,Costa,AKI,Aguacate hass,Frutas/Verduras,unidad,13.4,0.0,13.4,42,562.8,Transferencia,False,1,Wednesday
+2024-01-04,Cuenca,Sierra,TUTI,Huevos blancos,Lacteos,docena,9.09,0.05,8.64,50,432.0,Tarjeta credito,False,1,Thursday
+2024-01-04,Loja,Sierra,TIA,Agua mineral,Bebidas,botella,11.33,0.1,10.2,24,244.8,Transferencia,False,1,Thursday
+2024-01-04,Cuenca,Sierra,TIA,Platano verde,Frutas/Verduras,libra,5.12,0.0,5.12,33,168.96,Tarjeta credito,False,1,Thursday
+2024-01-04,Portoviejo,Costa,Supermaxi,Platano verde,Frutas/Verduras,libra,3.46,0.1,3.11,22,68.42,Efectivo,False,1,Thursday
+2024-01-04,Guayaquil,Costa,Supermaxi,Pasta de dientes,Cuidado personal,unidad,3.15,0.0,3.15,43,135.45,Efectivo,False,1,Thursday
+2024-01-04,Ambato,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,10.38,0.1,9.34,75,700.5,Transferencia,False,1,Thursday
+2024-01-04,Cuenca,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,11.13,0.15,9.46,20,189.2,Tarjeta credito,False,1,Thursday
+2024-01-04,Guayaquil,Costa,TIA,Yogurt natural,Lacteos,unidad,14.51,0.15,12.33,69,850.77,Transferencia,False,1,Thursday
+2024-01-04,Machala,Costa,TUTI,Galletas de soda,Galletas,paquete,9.15,0.0,9.15,34,311.1,Tarjeta credito,False,1,Thursday
+2024-01-04,Manta,Costa,Supermaxi,Queso fresco,Lacteos,libra,10.38,0.0,10.38,80,830.4,Transferencia,False,1,Thursday
+2024-01-04,Machala,Costa,TUTI,Galletas de soda,Galletas,paquete,11.62,0.1,10.46,58,606.68,Transferencia,False,1,Thursday
+2024-01-04,Guayaquil,Costa,TUTI,Pasta de dientes,Cuidado personal,unidad,9.21,0.0,9.21,41,377.61,Tarjeta credito,False,1,Thursday
+2024-01-04,Guayaquil,Costa,AKI,Arroz superior,Granos,libra,5.89,0.0,5.89,77,453.53,Tarjeta debito,False,1,Thursday
+2024-01-05,Machala,Costa,AKI,Huevos blancos,Lacteos,docena,6.97,0.1,6.27,24,150.48,Tarjeta debito,False,1,Friday
+2024-01-05,Quito,Sierra,Supermaxi,Detergente liquido,Limpieza,litro,2.87,0.0,2.87,5,14.35,Transferencia,False,1,Friday
+2024-01-05,Manta,Costa,AKI,Queso fresco,Lacteos,libra,6.05,0.1,5.45,77,419.65,Tarjeta debito,False,1,Friday
+2024-01-05,Cuenca,Sierra,TIA,Cloro,Limpieza,litro,2.57,0.0,2.57,61,156.77,Tarjeta debito,False,1,Friday
+2024-01-05,Machala,Costa,TUTI,Huevos blancos,Lacteos,docena,7.53,0.0,7.53,72,542.16,Tarjeta credito,False,1,Friday
+2024-01-05,Machala,Costa,Supermaxi,Pasta de dientes,Cuidado personal,unidad,6.47,0.1,5.82,27,157.14,Tarjeta debito,False,1,Friday
+2024-01-05,Guayaquil,Costa,Supermaxi,Pasta de dientes,Cuidado personal,unidad,10.18,0.0,10.18,40,407.2,Tarjeta credito,False,1,Friday
+2024-01-05,Guayaquil,Costa,AKI,Cerveza Pilsener,Bebidas,botella,11.58,0.0,11.58,45,521.1,Tarjeta credito,False,1,Friday
+2024-01-05,Cuenca,Sierra,TIA,Huevos blancos,Lacteos,docena,10.88,0.0,10.88,63,685.44,Tarjeta credito,False,1,Friday
+2024-01-06,Portoviejo,Costa,TUTI,Yogurt natural,Lacteos,unidad,11.9,0.0,11.9,55,654.5,Efectivo,False,1,Saturday
+2024-01-06,Cuenca,Sierra,AKI,Atun enlatado,Enlatados,unidad,12.63,0.0,12.63,32,404.16,Tarjeta debito,False,1,Saturday
+2024-01-06,Guayaquil,Costa,Supermaxi,Pasta de dientes,Cuidado personal,unidad,7.79,0.15,6.62,75,496.5,Transferencia,False,1,Saturday
+2024-01-06,Portoviejo,Costa,Supermaxi,Atun enlatado,Enlatados,unidad,5.12,0.0,5.12,43,220.16,Efectivo,False,1,Saturday
+2024-01-06,Manta,Costa,TIA,Atun enlatado,Enlatados,unidad,7.82,0.1,7.04,27,190.08,Tarjeta debito,False,1,Saturday
+2024-01-06,Guayaquil,Costa,TUTI,Papa chaucha,Frutas/Verduras,libra,1.21,0.0,1.21,53,64.13,Efectivo,False,1,Saturday
+2024-01-06,Manta,Costa,Supermaxi,Shampoo,Cuidado personal,unidad,11.21,0.15,9.53,17,162.01,Efectivo,False,1,Saturday
+2024-01-06,Machala,Costa,TIA,Huevos blancos,Lacteos,docena,5.29,0.0,5.29,24,126.96,Tarjeta debito,False,1,Saturday
+2024-01-06,Machala,Costa,AKI,Agua mineral,Bebidas,botella,8.87,0.15,7.54,13,98.02,Tarjeta debito,False,1,Saturday
+2024-01-06,Portoviejo,Costa,TIA,Aceite de girasol,Aceites,litro,11.58,0.0,11.58,74,856.92,Transferencia,False,1,Saturday
+2024-01-06,Loja,Sierra,AKI,Pan integral,Panaderia,unidad,11.0,0.1,9.9,37,366.3,Transferencia,False,1,Saturday
+2024-01-06,Machala,Costa,Supermaxi,Atun enlatado,Enlatados,unidad,8.14,0.0,8.14,44,358.16,Tarjeta debito,False,1,Saturday
+2024-01-06,Cuenca,Sierra,TIA,Yogurt natural,Lacteos,unidad,5.96,0.0,5.96,72,429.12,Tarjeta credito,False,1,Saturday
+2024-01-06,Loja,Sierra,TUTI,Tomate riñon,Frutas/Verduras,libra,4.28,0.0,4.28,45,192.6,Tarjeta debito,False,1,Saturday
+2024-01-06,Portoviejo,Costa,Supermaxi,Pan integral,Panaderia,unidad,2.18,0.0,2.18,68,148.24,Transferencia,False,1,Saturday
+2024-01-07,Ambato,Sierra,TIA,Atun enlatado,Enlatados,unidad,9.69,0.05,9.21,53,488.13,Tarjeta credito,False,1,Sunday
+2024-01-07,Machala,Costa,TUTI,Azucar blanca,Endulzantes,libra,11.94,0.1,10.75,39,419.25,Transferencia,False,1,Sunday
+2024-01-07,Quito,Sierra,TIA,Agua mineral,Bebidas,botella,10.91,0.0,10.91,7,76.37,Efectivo,False,1,Sunday
+2024-01-07,Guayaquil,Costa,AKI,Leche UHT,Lacteos,litro,2.46,0.05,2.34,64,149.76,Tarjeta debito,False,1,Sunday
+2024-01-07,Quito,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,13.68,0.0,13.68,14,191.52,Efectivo,False,1,Sunday
+2024-01-07,Manta,Costa,TIA,Agua mineral,Bebidas,botella,6.46,0.05,6.14,59,362.26,Tarjeta credito,False,1,Sunday
+2024-01-07,Cuenca,Sierra,TIA,Yogurt natural,Lacteos,unidad,7.76,0.0,7.76,49,380.24,Efectivo,False,1,Sunday
+2024-01-07,Cuenca,Sierra,TUTI,Detergente liquido,Limpieza,litro,8.88,0.15,7.55,49,369.95,Tarjeta credito,False,1,Sunday
+2024-01-07,Machala,Costa,TIA,Papa chaucha,Frutas/Verduras,libra,8.87,0.0,8.87,9,79.83,Tarjeta debito,False,1,Sunday
+2024-01-07,Loja,Sierra,TUTI,Shampoo,Cuidado personal,unidad,12.67,0.1,11.4,76,866.4,Efectivo,False,1,Sunday
+2024-01-07,Machala,Costa,AKI,Papel higienico,Limpieza,paquete,8.65,0.0,8.65,77,666.05,Transferencia,False,1,Sunday
+2024-01-07,Machala,Costa,Supermaxi,Platano verde,Frutas/Verduras,libra,11.56,0.0,11.56,65,751.4,Efectivo,False,1,Sunday
+2024-01-07,Portoviejo,Costa,TUTI,Pan integral,Panaderia,unidad,5.15,0.0,5.15,24,123.6,Efectivo,False,1,Sunday
+2024-01-07,Guayaquil,Costa,Supermaxi,Pan de molde,Panaderia,unidad,8.84,0.0,8.84,57,503.88,Tarjeta debito,False,1,Sunday
+2024-01-08,Ambato,Sierra,TIA,Cebolla blanca,Frutas/Verduras,libra,8.9,0.0,8.9,74,658.6,Tarjeta credito,False,1,Monday
+2024-01-08,Guayaquil,Costa,AKI,Gaseosa Coca-Cola,Bebidas,botella,11.48,0.0,11.48,35,401.8,Tarjeta debito,False,1,Monday
+2024-01-08,Ambato,Sierra,Supermaxi,Pan integral,Panaderia,unidad,7.78,0.05,7.39,65,480.35,Tarjeta debito,False,1,Monday
+2024-01-08,Quito,Sierra,TUTI,Cloro,Limpieza,litro,3.56,0.0,3.56,30,106.8,Tarjeta debito,False,1,Monday
+2024-01-08,Machala,Costa,TIA,Aceite de girasol,Aceites,litro,6.05,0.15,5.14,47,241.58,Tarjeta credito,False,1,Monday
+2024-01-08,Quito,Sierra,AKI,Detergente liquido,Limpieza,litro,1.8,0.15,1.53,23,35.19,Tarjeta credito,False,1,Monday
+2024-01-08,Portoviejo,Costa,AKI,Papel higienico,Limpieza,paquete,12.05,0.05,11.45,80,916.0,Tarjeta credito,False,1,Monday
+2024-01-08,Portoviejo,Costa,AKI,Pasta de dientes,Cuidado personal,unidad,7.21,0.05,6.85,57,390.45,Tarjeta credito,False,1,Monday
+2024-01-08,Portoviejo,Costa,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,11.97,0.0,11.97,66,790.02,Efectivo,False,1,Monday
+2024-01-08,Guayaquil,Costa,TUTI,Cloro,Limpieza,litro,15.62,0.15,13.28,57,756.96,Tarjeta credito,False,1,Monday
+2024-01-08,Quito,Sierra,AKI,Queso fresco,Lacteos,libra,7.71,0.15,6.55,8,52.4,Transferencia,False,1,Monday
+2024-01-08,Quito,Sierra,AKI,Yogurt natural,Lacteos,unidad,10.78,0.0,10.78,35,377.3,Efectivo,False,1,Monday
+2024-01-08,Portoviejo,Costa,TIA,Pan de molde,Panaderia,unidad,13.53,0.0,13.53,62,838.86,Transferencia,False,1,Monday
+2024-01-08,Portoviejo,Costa,TIA,Jabon de lavanderia,Limpieza,unidad,10.26,0.1,9.23,17,156.91,Transferencia,False,1,Monday
+2024-01-09,Manta,Costa,TUTI,Cafe instantaneo,Bebidas,frasco,14.38,0.0,14.38,71,1020.98,Tarjeta debito,False,1,Tuesday
+2024-01-09,Manta,Costa,TUTI,Platano verde,Frutas/Verduras,libra,9.41,0.15,8.0,65,520.0,Efectivo,False,1,Tuesday
+2024-01-09,Guayaquil,Costa,TIA,Queso fresco,Lacteos,libra,9.81,0.0,9.81,39,382.59,Transferencia,False,1,Tuesday
+2024-01-09,Machala,Costa,AKI,Galletas de soda,Galletas,paquete,5.84,0.15,4.96,53,262.88,Transferencia,False,1,Tuesday
+2024-01-09,Guayaquil,Costa,Supermaxi,Galletas de soda,Galletas,paquete,10.48,0.0,10.48,50,524.0,Transferencia,False,1,Tuesday
+2024-01-09,Cuenca,Sierra,TIA,Jabon de lavanderia,Limpieza,unidad,8.09,0.0,8.09,51,412.59,Efectivo,False,1,Tuesday
+2024-01-09,Cuenca,Sierra,TUTI,Arroz superior,Granos,libra,8.71,0.1,7.84,56,439.04,Tarjeta debito,False,1,Tuesday
+2024-01-09,Manta,Costa,TIA,Jabon de lavanderia,Limpieza,unidad,8.35,0.0,8.35,12,100.2,Transferencia,False,1,Tuesday
+2024-01-09,Machala,Costa,TIA,Azucar blanca,Endulzantes,libra,7.11,0.0,7.11,26,184.86,Efectivo,False,1,Tuesday
+2024-01-10,Quito,Sierra,TUTI,Tomate riñon,Frutas/Verduras,libra,9.73,0.0,9.73,55,535.15,Tarjeta credito,False,1,Wednesday
+2024-01-10,Machala,Costa,TIA,Jabon de lavanderia,Limpieza,unidad,4.31,0.0,4.31,78,336.18,Transferencia,False,1,Wednesday
+2024-01-10,Ambato,Sierra,TUTI,Agua mineral,Bebidas,botella,13.67,0.0,13.67,23,314.41,Efectivo,False,1,Wednesday
+2024-01-10,Loja,Sierra,TIA,Aguacate hass,Frutas/Verduras,unidad,7.61,0.0,7.61,61,464.21,Efectivo,False,1,Wednesday
+2024-01-10,Cuenca,Sierra,TIA,Pan de molde,Panaderia,unidad,1.17,0.0,1.17,65,76.05,Transferencia,False,1,Wednesday
+2024-01-10,Manta,Costa,TUTI,Cebolla blanca,Frutas/Verduras,libra,4.8,0.05,4.56,26,118.56,Efectivo,False,1,Wednesday
+2024-01-10,Cuenca,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,5.65,0.05,5.37,39,209.43,Tarjeta debito,False,1,Wednesday
+2024-01-10,Loja,Sierra,Supermaxi,Pan de molde,Panaderia,unidad,11.17,0.05,10.61,37,392.57,Efectivo,False,1,Wednesday
+2024-01-10,Quito,Sierra,TUTI,Papel higienico,Limpieza,paquete,7.43,0.0,7.43,34,252.62,Tarjeta credito,False,1,Wednesday
+2024-01-10,Cuenca,Sierra,TIA,Leche UHT,Lacteos,litro,12.77,0.1,11.49,51,585.99,Tarjeta credito,False,1,Wednesday
+2024-01-10,Loja,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,9.77,0.0,9.77,12,117.24,Transferencia,False,1,Wednesday
+2024-01-10,Ambato,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,4.77,0.0,4.77,27,128.79,Tarjeta debito,False,1,Wednesday
+2024-01-10,Loja,Sierra,AKI,Huevos blancos,Lacteos,docena,6.61,0.0,6.61,66,436.26,Tarjeta credito,False,1,Wednesday
+2024-01-10,Machala,Costa,TIA,Cerveza Pilsener,Bebidas,botella,11.15,0.05,10.59,43,455.37,Tarjeta debito,False,1,Wednesday
+2024-01-10,Guayaquil,Costa,Supermaxi,Queso fresco,Lacteos,libra,8.81,0.0,8.81,51,449.31,Efectivo,False,1,Wednesday
+2024-01-10,Cuenca,Sierra,TIA,Pan de molde,Panaderia,unidad,6.66,0.15,5.66,19,107.54,Efectivo,False,1,Wednesday
+2024-01-11,Cuenca,Sierra,AKI,Detergente liquido,Limpieza,litro,13.82,0.0,13.82,80,1105.6,Tarjeta debito,False,1,Thursday
+2024-01-11,Portoviejo,Costa,TUTI,Detergente liquido,Limpieza,litro,7.91,0.05,7.51,26,195.26,Tarjeta credito,False,1,Thursday
+2024-01-11,Manta,Costa,TIA,Cerveza Pilsener,Bebidas,botella,12.47,0.1,11.22,8,89.76,Efectivo,False,1,Thursday
+2024-01-11,Ambato,Sierra,AKI,Cebolla blanca,Frutas/Verduras,libra,5.37,0.0,5.37,74,397.38,Tarjeta debito,False,1,Thursday
+2024-01-11,Quito,Sierra,TIA,Agua mineral,Bebidas,botella,12.61,0.0,12.61,72,907.92,Efectivo,False,1,Thursday
+2024-01-11,Ambato,Sierra,TUTI,Azucar blanca,Endulzantes,libra,3.9,0.15,3.31,44,145.64,Efectivo,False,1,Thursday
+2024-01-11,Loja,Sierra,TUTI,Pasta de dientes,Cuidado personal,unidad,0.73,0.0,0.73,67,48.91,Efectivo,False,1,Thursday
+2024-01-11,Portoviejo,Costa,TUTI,Azucar blanca,Endulzantes,libra,1.32,0.0,1.32,70,92.4,Tarjeta debito,False,1,Thursday
+2024-01-11,Machala,Costa,Supermaxi,Jabon de lavanderia,Limpieza,unidad,2.65,0.05,2.52,48,120.96,Transferencia,False,1,Thursday
+2024-01-11,Portoviejo,Costa,TIA,Aguacate hass,Frutas/Verduras,unidad,8.76,0.15,7.45,26,193.7,Transferencia,False,1,Thursday
+2024-01-11,Machala,Costa,TIA,Platano verde,Frutas/Verduras,libra,7.19,0.1,6.47,29,187.63,Tarjeta debito,False,1,Thursday
+2024-01-11,Ambato,Sierra,Supermaxi,Atun enlatado,Enlatados,unidad,9.04,0.15,7.68,72,552.96,Transferencia,False,1,Thursday
+2024-01-11,Portoviejo,Costa,AKI,Azucar blanca,Endulzantes,libra,2.14,0.1,1.93,66,127.38,Tarjeta debito,False,1,Thursday
+2024-01-12,Manta,Costa,TUTI,Cafe instantaneo,Bebidas,frasco,10.22,0.05,9.71,72,699.12,Transferencia,False,1,Friday
+2024-01-12,Ambato,Sierra,TUTI,Pan de molde,Panaderia,unidad,10.22,0.15,8.69,8,69.52,Tarjeta debito,False,1,Friday
+2024-01-12,Cuenca,Sierra,AKI,Pasta de dientes,Cuidado personal,unidad,5.14,0.05,4.88,13,63.44,Transferencia,False,1,Friday
+2024-01-12,Manta,Costa,AKI,Papel higienico,Limpieza,paquete,2.87,0.0,2.87,38,109.06,Tarjeta credito,False,1,Friday
+2024-01-12,Portoviejo,Costa,TUTI,Aceite de girasol,Aceites,litro,13.53,0.1,12.18,61,742.98,Tarjeta credito,False,1,Friday
+2024-01-12,Machala,Costa,TUTI,Aguacate hass,Frutas/Verduras,unidad,13.09,0.1,11.78,63,742.14,Tarjeta debito,False,1,Friday
+2024-01-12,Loja,Sierra,Supermaxi,Cafe instantaneo,Bebidas,frasco,7.59,0.0,7.59,38,288.42,Transferencia,False,1,Friday
+2024-01-12,Manta,Costa,TUTI,Platano verde,Frutas/Verduras,libra,9.82,0.1,8.84,20,176.8,Efectivo,False,1,Friday
+2024-01-12,Machala,Costa,TIA,Queso fresco,Lacteos,libra,9.98,0.0,9.98,9,89.82,Transferencia,False,1,Friday
+2024-01-12,Machala,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,8.0,0.0,8.0,71,568.0,Tarjeta debito,False,1,Friday
+2024-01-12,Manta,Costa,TIA,Aguacate hass,Frutas/Verduras,unidad,2.55,0.0,2.55,5,12.75,Tarjeta debito,False,1,Friday
+2024-01-12,Guayaquil,Costa,Supermaxi,Aceite de girasol,Aceites,litro,5.67,0.15,4.82,12,57.84,Tarjeta debito,False,1,Friday
+2024-01-12,Ambato,Sierra,TIA,Shampoo,Cuidado personal,unidad,10.77,0.0,10.77,20,215.4,Tarjeta debito,False,1,Friday
+2024-01-12,Portoviejo,Costa,TIA,Cafe instantaneo,Bebidas,frasco,8.9,0.0,8.9,21,186.9,Tarjeta credito,False,1,Friday
+2024-01-12,Machala,Costa,AKI,Pasta de dientes,Cuidado personal,unidad,7.48,0.0,7.48,34,254.32,Transferencia,False,1,Friday
+2024-01-12,Machala,Costa,Supermaxi,Pasta de dientes,Cuidado personal,unidad,4.14,0.15,3.52,11,38.72,Transferencia,False,1,Friday
+2024-01-12,Manta,Costa,TIA,Aceite de girasol,Aceites,litro,4.7,0.15,4.0,43,172.0,Tarjeta credito,False,1,Friday
+2024-01-12,Machala,Costa,TUTI,Aguacate hass,Frutas/Verduras,unidad,3.58,0.15,3.04,56,170.24,Efectivo,False,1,Friday
+2024-01-12,Machala,Costa,AKI,Queso fresco,Lacteos,libra,3.3,0.05,3.13,8,25.04,Efectivo,False,1,Friday
+2024-01-12,Machala,Costa,Supermaxi,Leche UHT,Lacteos,litro,5.94,0.05,5.64,14,78.96,Transferencia,False,1,Friday
+2024-01-13,Machala,Costa,AKI,Tomate riñon,Frutas/Verduras,libra,9.4,0.15,7.99,51,407.49,Tarjeta credito,False,1,Saturday
+2024-01-13,Machala,Costa,TIA,Atun enlatado,Enlatados,unidad,1.46,0.05,1.39,6,8.34,Efectivo,False,1,Saturday
+2024-01-13,Machala,Costa,TUTI,Azucar blanca,Endulzantes,libra,5.14,0.15,4.37,15,65.55,Tarjeta debito,False,1,Saturday
+2024-01-13,Manta,Costa,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,8.81,0.0,8.81,19,167.39,Efectivo,False,1,Saturday
+2024-01-13,Guayaquil,Costa,TUTI,Leche UHT,Lacteos,litro,7.53,0.05,7.15,25,178.75,Tarjeta debito,False,1,Saturday
+2024-01-13,Guayaquil,Costa,TUTI,Platano verde,Frutas/Verduras,libra,2.84,0.0,2.84,18,51.12,Efectivo,False,1,Saturday
+2024-01-13,Quito,Sierra,TIA,Aceite de girasol,Aceites,litro,8.54,0.1,7.69,57,438.33,Transferencia,False,1,Saturday
+2024-01-13,Portoviejo,Costa,TUTI,Tomate riñon,Frutas/Verduras,libra,6.82,0.0,6.82,78,531.96,Tarjeta credito,False,1,Saturday
+2024-01-13,Cuenca,Sierra,TUTI,Detergente liquido,Limpieza,litro,14.7,0.15,12.49,34,424.66,Tarjeta credito,False,1,Saturday
+2024-01-13,Machala,Costa,Supermaxi,Huevos blancos,Lacteos,docena,11.55,0.1,10.4,68,707.2,Tarjeta debito,False,1,Saturday
+2024-01-13,Loja,Sierra,TUTI,Pasta de dientes,Cuidado personal,unidad,14.71,0.0,14.71,70,1029.7,Tarjeta credito,False,1,Saturday
+2024-01-13,Loja,Sierra,AKI,Gaseosa Coca-Cola,Bebidas,botella,8.8,0.0,8.8,67,589.6,Tarjeta debito,False,1,Saturday
+2024-01-13,Ambato,Sierra,AKI,Pasta de dientes,Cuidado personal,unidad,10.33,0.0,10.33,22,227.26,Efectivo,False,1,Saturday
+2024-01-13,Ambato,Sierra,AKI,Leche UHT,Lacteos,litro,1.98,0.15,1.68,53,89.04,Tarjeta credito,False,1,Saturday
+2024-01-13,Portoviejo,Costa,AKI,Agua mineral,Bebidas,botella,10.88,0.0,10.88,19,206.72,Tarjeta debito,False,1,Saturday
+2024-01-13,Quito,Sierra,Supermaxi,Papel higienico,Limpieza,paquete,8.86,0.0,8.86,66,584.76,Transferencia,False,1,Saturday
+2024-01-13,Cuenca,Sierra,TUTI,Jabon de lavanderia,Limpieza,unidad,8.72,0.05,8.28,79,654.12,Efectivo,False,1,Saturday
+2024-01-13,Ambato,Sierra,AKI,Platano verde,Frutas/Verduras,libra,8.68,0.1,7.81,24,187.44,Efectivo,False,1,Saturday
+2024-01-13,Machala,Costa,Supermaxi,Cerveza Pilsener,Bebidas,botella,7.83,0.15,6.66,60,399.6,Efectivo,False,1,Saturday
+2024-01-14,Loja,Sierra,TUTI,Aceite de girasol,Aceites,litro,4.68,0.0,4.68,14,65.52,Tarjeta debito,False,1,Sunday
+2024-01-14,Cuenca,Sierra,TUTI,Cafe instantaneo,Bebidas,frasco,3.18,0.05,3.02,38,114.76,Transferencia,False,1,Sunday
+2024-01-14,Manta,Costa,TUTI,Galletas de soda,Galletas,paquete,7.87,0.05,7.48,56,418.88,Tarjeta credito,False,1,Sunday
+2024-01-14,Portoviejo,Costa,TIA,Leche UHT,Lacteos,litro,3.82,0.0,3.82,16,61.12,Efectivo,False,1,Sunday
+2024-01-14,Machala,Costa,TIA,Arroz superior,Granos,libra,6.22,0.0,6.22,80,497.6,Tarjeta credito,False,1,Sunday
+2024-01-14,Quito,Sierra,Supermaxi,Leche UHT,Lacteos,litro,14.69,0.0,14.69,11,161.59,Transferencia,False,1,Sunday
+2024-01-14,Quito,Sierra,TIA,Detergente liquido,Limpieza,litro,15.9,0.15,13.52,46,621.92,Tarjeta credito,False,1,Sunday
+2024-01-14,Machala,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,12.43,0.0,12.43,52,646.36,Tarjeta debito,False,1,Sunday
+2024-01-14,Machala,Costa,AKI,Azucar blanca,Endulzantes,libra,13.85,0.0,13.85,11,152.35,Transferencia,False,1,Sunday
+2024-01-14,Guayaquil,Costa,TIA,Cloro,Limpieza,litro,2.79,0.0,2.79,56,156.24,Tarjeta debito,False,1,Sunday
+2024-01-14,Guayaquil,Costa,Supermaxi,Arroz superior,Granos,libra,10.88,0.0,10.88,51,554.88,Efectivo,False,1,Sunday
+2024-01-14,Guayaquil,Costa,TIA,Arroz superior,Granos,libra,6.98,0.0,6.98,72,502.56,Transferencia,False,1,Sunday
+2024-01-14,Manta,Costa,AKI,Tomate riñon,Frutas/Verduras,libra,7.6,0.0,7.6,52,395.2,Efectivo,False,1,Sunday
+2024-01-14,Guayaquil,Costa,AKI,Azucar blanca,Endulzantes,libra,7.85,0.0,7.85,10,78.5,Tarjeta credito,False,1,Sunday
+2024-01-14,Portoviejo,Costa,Supermaxi,Aceite de girasol,Aceites,litro,11.78,0.05,11.19,70,783.3,Transferencia,False,1,Sunday
+2024-01-14,Loja,Sierra,AKI,Pasta de dientes,Cuidado personal,unidad,14.5,0.0,14.5,60,870.0,Efectivo,False,1,Sunday
+2024-01-14,Portoviejo,Costa,AKI,Aceite de girasol,Aceites,litro,3.1,0.0,3.1,67,207.7,Transferencia,False,1,Sunday
+2024-01-15,Cuenca,Sierra,Supermaxi,Queso fresco,Lacteos,libra,1.82,0.1,1.64,11,18.04,Tarjeta debito,False,1,Monday
+2024-01-15,Machala,Costa,TIA,Papa chaucha,Frutas/Verduras,libra,1.52,0.0,1.52,68,103.36,Transferencia,False,1,Monday
+2024-01-15,Portoviejo,Costa,Supermaxi,Azucar blanca,Endulzantes,libra,10.85,0.0,10.85,71,770.35,Efectivo,False,1,Monday
+2024-01-15,Manta,Costa,TUTI,Papel higienico,Limpieza,paquete,0.54,0.0,0.54,16,8.64,Transferencia,False,1,Monday
+2024-01-15,Portoviejo,Costa,Supermaxi,Cerveza Pilsener,Bebidas,botella,4.46,0.0,4.46,70,312.2,Tarjeta credito,False,1,Monday
+2024-01-15,Manta,Costa,Supermaxi,Papel higienico,Limpieza,paquete,9.36,0.0,9.36,80,748.8,Tarjeta credito,False,1,Monday
+2024-01-15,Quito,Sierra,TIA,Leche UHT,Lacteos,litro,5.31,0.0,5.31,68,361.08,Efectivo,False,1,Monday
+2024-01-15,Cuenca,Sierra,AKI,Agua mineral,Bebidas,botella,5.23,0.1,4.71,63,296.73,Tarjeta credito,False,1,Monday
+2024-01-15,Portoviejo,Costa,TUTI,Galletas de soda,Galletas,paquete,7.37,0.0,7.37,7,51.59,Tarjeta debito,False,1,Monday
+2024-01-15,Portoviejo,Costa,TIA,Arroz superior,Granos,libra,4.78,0.0,4.78,15,71.7,Tarjeta debito,False,1,Monday
+2024-01-15,Guayaquil,Costa,AKI,Arroz superior,Granos,libra,12.58,0.0,12.58,48,603.84,Tarjeta credito,False,1,Monday
+2024-01-15,Loja,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,9.92,0.1,8.93,36,321.48,Efectivo,False,1,Monday
+2024-01-15,Ambato,Sierra,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,14.95,0.0,14.95,6,89.7,Tarjeta credito,False,1,Monday
+2024-01-16,Manta,Costa,Supermaxi,Aceite de girasol,Aceites,litro,2.15,0.0,2.15,34,73.1,Tarjeta debito,False,1,Tuesday
+2024-01-16,Ambato,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,3.4,0.15,2.89,56,161.84,Tarjeta debito,False,1,Tuesday
+2024-01-16,Guayaquil,Costa,TUTI,Aguacate hass,Frutas/Verduras,unidad,0.53,0.0,0.53,66,34.98,Tarjeta credito,False,1,Tuesday
+2024-01-16,Guayaquil,Costa,TIA,Cafe instantaneo,Bebidas,frasco,8.48,0.0,8.48,26,220.48,Tarjeta debito,False,1,Tuesday
+2024-01-16,Loja,Sierra,AKI,Agua mineral,Bebidas,botella,9.76,0.15,8.3,51,423.3,Tarjeta debito,False,1,Tuesday
+2024-01-16,Cuenca,Sierra,TUTI,Galletas de soda,Galletas,paquete,6.77,0.0,6.77,12,81.24,Tarjeta debito,False,1,Tuesday
+2024-01-16,Portoviejo,Costa,TIA,Shampoo,Cuidado personal,unidad,0.62,0.1,0.56,48,26.88,Transferencia,False,1,Tuesday
+2024-01-16,Cuenca,Sierra,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,10.45,0.0,10.45,44,459.8,Tarjeta credito,False,1,Tuesday
+2024-01-16,Ambato,Sierra,TIA,Gaseosa Coca-Cola,Bebidas,botella,10.61,0.0,10.61,43,456.23,Efectivo,False,1,Tuesday
+2024-01-16,Machala,Costa,TIA,Papa chaucha,Frutas/Verduras,libra,9.97,0.0,9.97,73,727.81,Transferencia,False,1,Tuesday
+2024-01-16,Portoviejo,Costa,Supermaxi,Pan integral,Panaderia,unidad,7.65,0.0,7.65,23,175.95,Tarjeta credito,False,1,Tuesday
+2024-01-16,Loja,Sierra,Supermaxi,Pan integral,Panaderia,unidad,12.5,0.1,11.25,68,765.0,Tarjeta debito,False,1,Tuesday
+2024-01-16,Manta,Costa,TIA,Galletas de soda,Galletas,paquete,5.13,0.0,5.13,64,328.32,Tarjeta credito,False,1,Tuesday
+2024-01-16,Cuenca,Sierra,AKI,Arroz superior,Granos,libra,4.85,0.0,4.85,65,315.25,Tarjeta credito,False,1,Tuesday
+2024-01-17,Portoviejo,Costa,AKI,Aguacate hass,Frutas/Verduras,unidad,11.22,0.0,11.22,20,224.4,Efectivo,False,1,Wednesday
+2024-01-17,Machala,Costa,Supermaxi,Galletas de soda,Galletas,paquete,3.72,0.05,3.53,78,275.34,Efectivo,False,1,Wednesday
+2024-01-17,Manta,Costa,Supermaxi,Agua mineral,Bebidas,botella,12.15,0.0,12.15,75,911.25,Efectivo,False,1,Wednesday
+2024-01-17,Quito,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,13.98,0.15,11.88,23,273.24,Tarjeta credito,False,1,Wednesday
+2024-01-17,Quito,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,12.86,0.0,12.86,36,462.96,Tarjeta debito,False,1,Wednesday
+2024-01-17,Ambato,Sierra,Supermaxi,Atun enlatado,Enlatados,unidad,14.3,0.0,14.3,50,715.0,Tarjeta debito,False,1,Wednesday
+2024-01-17,Portoviejo,Costa,Supermaxi,Papa chaucha,Frutas/Verduras,libra,2.63,0.1,2.37,7,16.59,Tarjeta debito,False,1,Wednesday
+2024-01-17,Guayaquil,Costa,Supermaxi,Aceite de girasol,Aceites,litro,2.05,0.05,1.95,52,101.4,Efectivo,False,1,Wednesday
+2024-01-17,Machala,Costa,TIA,Azucar blanca,Endulzantes,libra,4.66,0.15,3.96,15,59.4,Efectivo,False,1,Wednesday
+2024-01-17,Machala,Costa,TUTI,Yogurt natural,Lacteos,unidad,11.8,0.0,11.8,18,212.4,Tarjeta debito,False,1,Wednesday
+2024-01-17,Loja,Sierra,AKI,Platano verde,Frutas/Verduras,libra,14.67,0.05,13.94,52,724.88,Efectivo,False,1,Wednesday
+2024-01-17,Guayaquil,Costa,TIA,Aceite de girasol,Aceites,litro,3.88,0.05,3.69,14,51.66,Tarjeta debito,False,1,Wednesday
+2024-01-17,Cuenca,Sierra,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,4.95,0.1,4.46,42,187.32,Tarjeta debito,False,1,Wednesday
+2024-01-17,Guayaquil,Costa,AKI,Huevos blancos,Lacteos,docena,7.06,0.0,7.06,65,458.9,Tarjeta debito,False,1,Wednesday
+2024-01-17,Cuenca,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,12.42,0.1,11.18,71,793.78,Tarjeta debito,False,1,Wednesday
+2024-01-18,Portoviejo,Costa,TIA,Papa chaucha,Frutas/Verduras,libra,8.03,0.0,8.03,69,554.07,Transferencia,False,1,Thursday
+2024-01-18,Ambato,Sierra,TUTI,Detergente liquido,Limpieza,litro,11.44,0.0,11.44,12,137.28,Tarjeta credito,False,1,Thursday
+2024-01-18,Loja,Sierra,AKI,Atun enlatado,Enlatados,unidad,10.9,0.05,10.36,17,176.12,Efectivo,False,1,Thursday
+2024-01-18,Loja,Sierra,TIA,Aguacate hass,Frutas/Verduras,unidad,10.4,0.0,10.4,74,769.6,Tarjeta credito,False,1,Thursday
+2024-01-18,Manta,Costa,Supermaxi,Tomate riñon,Frutas/Verduras,libra,12.41,0.0,12.41,9,111.69,Transferencia,False,1,Thursday
+2024-01-18,Portoviejo,Costa,TUTI,Huevos blancos,Lacteos,docena,13.92,0.15,11.83,10,118.3,Efectivo,False,1,Thursday
+2024-01-18,Portoviejo,Costa,TUTI,Aguacate hass,Frutas/Verduras,unidad,1.69,0.0,1.69,18,30.42,Efectivo,False,1,Thursday
+2024-01-18,Loja,Sierra,AKI,Tomate riñon,Frutas/Verduras,libra,6.88,0.0,6.88,60,412.8,Tarjeta credito,False,1,Thursday
+2024-01-18,Loja,Sierra,TIA,Shampoo,Cuidado personal,unidad,5.38,0.1,4.84,46,222.64,Tarjeta debito,False,1,Thursday
+2024-01-18,Loja,Sierra,AKI,Yogurt natural,Lacteos,unidad,14.47,0.0,14.47,45,651.15,Tarjeta debito,False,1,Thursday
+2024-01-18,Portoviejo,Costa,TUTI,Queso fresco,Lacteos,libra,6.06,0.0,6.06,70,424.2,Efectivo,False,1,Thursday
+2024-01-18,Portoviejo,Costa,TUTI,Shampoo,Cuidado personal,unidad,1.76,0.05,1.67,17,28.39,Efectivo,False,1,Thursday
+2024-01-18,Manta,Costa,TIA,Atun enlatado,Enlatados,unidad,7.26,0.15,6.17,71,438.07,Transferencia,False,1,Thursday
+2024-01-18,Quito,Sierra,TIA,Cerveza Pilsener,Bebidas,botella,3.74,0.0,3.74,32,119.68,Tarjeta credito,False,1,Thursday
+2024-01-18,Quito,Sierra,AKI,Cafe instantaneo,Bebidas,frasco,15.13,0.0,15.13,18,272.34,Tarjeta credito,False,1,Thursday
+2024-01-18,Ambato,Sierra,Supermaxi,Queso fresco,Lacteos,libra,4.51,0.0,4.51,51,230.01,Tarjeta credito,False,1,Thursday
+2024-01-19,Quito,Sierra,AKI,Cloro,Limpieza,litro,3.09,0.0,3.09,12,37.08,Tarjeta credito,False,1,Friday
+2024-01-19,Manta,Costa,Supermaxi,Pan de molde,Panaderia,unidad,14.81,0.15,12.59,63,793.17,Tarjeta credito,False,1,Friday
+2024-01-19,Loja,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,8.66,0.0,8.66,33,285.78,Efectivo,False,1,Friday
+2024-01-19,Guayaquil,Costa,TIA,Galletas de soda,Galletas,paquete,12.12,0.0,12.12,36,436.32,Tarjeta credito,False,1,Friday
+2024-01-19,Quito,Sierra,AKI,Cafe instantaneo,Bebidas,frasco,6.15,0.05,5.84,60,350.4,Tarjeta debito,False,1,Friday
+2024-01-19,Machala,Costa,Supermaxi,Pan integral,Panaderia,unidad,13.49,0.0,13.49,78,1052.22,Transferencia,False,1,Friday
+2024-01-19,Machala,Costa,TIA,Huevos blancos,Lacteos,docena,3.62,0.1,3.26,46,149.96,Efectivo,False,1,Friday
+2024-01-19,Cuenca,Sierra,TUTI,Agua mineral,Bebidas,botella,13.91,0.1,12.52,9,112.68,Transferencia,False,1,Friday
+2024-01-19,Manta,Costa,TIA,Shampoo,Cuidado personal,unidad,8.53,0.0,8.53,76,648.28,Efectivo,False,1,Friday
+2024-01-19,Machala,Costa,TUTI,Papa chaucha,Frutas/Verduras,libra,5.44,0.05,5.17,22,113.74,Efectivo,False,1,Friday
+2024-01-19,Ambato,Sierra,AKI,Atun enlatado,Enlatados,unidad,2.2,0.0,2.2,52,114.4,Transferencia,False,1,Friday
+2024-01-19,Ambato,Sierra,Supermaxi,Pasta de dientes,Cuidado personal,unidad,7.67,0.15,6.52,36,234.72,Efectivo,False,1,Friday
+2024-01-19,Quito,Sierra,AKI,Queso fresco,Lacteos,libra,15.12,0.0,15.12,47,710.64,Tarjeta debito,False,1,Friday
+2024-01-19,Portoviejo,Costa,TUTI,Azucar blanca,Endulzantes,libra,8.1,0.0,8.1,53,429.3,Tarjeta debito,False,1,Friday
+2024-01-20,Manta,Costa,TUTI,Azucar blanca,Endulzantes,libra,5.24,0.1,4.72,33,155.76,Efectivo,False,1,Saturday
+2024-01-20,Guayaquil,Costa,Supermaxi,Papel higienico,Limpieza,paquete,15.59,0.0,15.59,63,982.17,Transferencia,False,1,Saturday
+2024-01-20,Manta,Costa,TIA,Cebolla blanca,Frutas/Verduras,libra,7.99,0.0,7.99,32,255.68,Transferencia,False,1,Saturday
+2024-01-20,Ambato,Sierra,TIA,Arroz superior,Granos,libra,7.34,0.15,6.24,54,336.96,Tarjeta debito,False,1,Saturday
+2024-01-20,Loja,Sierra,TIA,Detergente liquido,Limpieza,litro,8.44,0.1,7.6,65,494.0,Tarjeta debito,False,1,Saturday
+2024-01-20,Machala,Costa,TIA,Aceite de girasol,Aceites,litro,7.91,0.0,7.91,31,245.21,Tarjeta credito,False,1,Saturday
+2024-01-20,Portoviejo,Costa,AKI,Galletas de soda,Galletas,paquete,13.03,0.0,13.03,45,586.35,Transferencia,False,1,Saturday
+2024-01-20,Ambato,Sierra,TUTI,Queso fresco,Lacteos,libra,12.63,0.0,12.63,50,631.5,Efectivo,False,1,Saturday
+2024-01-20,Ambato,Sierra,AKI,Galletas de soda,Galletas,paquete,1.27,0.0,1.27,19,24.13,Transferencia,False,1,Saturday
+2024-01-20,Ambato,Sierra,AKI,Gaseosa Coca-Cola,Bebidas,botella,9.27,0.0,9.27,69,639.63,Efectivo,False,1,Saturday
+2024-01-20,Quito,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,7.43,0.05,7.06,32,225.92,Transferencia,False,1,Saturday
+2024-01-20,Cuenca,Sierra,Supermaxi,Pan de molde,Panaderia,unidad,11.8,0.0,11.8,41,483.8,Efectivo,False,1,Saturday
+2024-01-20,Guayaquil,Costa,TUTI,Cebolla blanca,Frutas/Verduras,libra,8.83,0.1,7.95,79,628.05,Tarjeta debito,False,1,Saturday
+2024-01-20,Ambato,Sierra,TUTI,Cerveza Pilsener,Bebidas,botella,14.38,0.1,12.94,66,854.04,Transferencia,False,1,Saturday
+2024-01-21,Ambato,Sierra,TIA,Cebolla blanca,Frutas/Verduras,libra,0.73,0.15,0.62,44,27.28,Transferencia,False,1,Sunday
+2024-01-21,Machala,Costa,AKI,Pan integral,Panaderia,unidad,2.93,0.0,2.93,19,55.67,Tarjeta credito,False,1,Sunday
+2024-01-21,Portoviejo,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,12.15,0.1,10.94,41,448.54,Transferencia,False,1,Sunday
+2024-01-21,Loja,Sierra,TUTI,Papel higienico,Limpieza,paquete,2.14,0.0,2.14,12,25.68,Efectivo,False,1,Sunday
+2024-01-21,Cuenca,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,14.0,0.05,13.3,45,598.5,Transferencia,False,1,Sunday
+2024-01-21,Cuenca,Sierra,TUTI,Aceite de girasol,Aceites,litro,3.02,0.0,3.02,14,42.28,Efectivo,False,1,Sunday
+2024-01-21,Portoviejo,Costa,AKI,Cafe instantaneo,Bebidas,frasco,11.62,0.0,11.62,34,395.08,Efectivo,False,1,Sunday
+2024-01-21,Manta,Costa,Supermaxi,Jabon de lavanderia,Limpieza,unidad,13.21,0.05,12.55,17,213.35,Tarjeta credito,False,1,Sunday
+2024-01-21,Quito,Sierra,TUTI,Jabon de lavanderia,Limpieza,unidad,1.22,0.1,1.1,78,85.8,Tarjeta debito,False,1,Sunday
+2024-01-21,Portoviejo,Costa,TIA,Detergente liquido,Limpieza,litro,0.92,0.05,0.87,35,30.45,Tarjeta credito,False,1,Sunday
+2024-01-21,Machala,Costa,Supermaxi,Galletas de soda,Galletas,paquete,7.79,0.15,6.62,58,383.96,Tarjeta debito,False,1,Sunday
+2024-01-21,Machala,Costa,TUTI,Agua mineral,Bebidas,botella,14.61,0.0,14.61,24,350.64,Tarjeta debito,False,1,Sunday
+2024-01-21,Guayaquil,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,2.56,0.0,2.56,30,76.8,Transferencia,False,1,Sunday
+2024-01-21,Portoviejo,Costa,AKI,Yogurt natural,Lacteos,unidad,13.08,0.05,12.43,75,932.25,Efectivo,False,1,Sunday
+2024-01-21,Machala,Costa,AKI,Pasta de dientes,Cuidado personal,unidad,8.85,0.05,8.41,19,159.79,Tarjeta debito,False,1,Sunday
+2024-01-22,Cuenca,Sierra,AKI,Gaseosa Coca-Cola,Bebidas,botella,12.21,0.0,12.21,59,720.39,Efectivo,False,1,Monday
+2024-01-22,Quito,Sierra,TUTI,Azucar blanca,Endulzantes,libra,9.26,0.0,9.26,43,398.18,Transferencia,False,1,Monday
+2024-01-22,Loja,Sierra,AKI,Aguacate hass,Frutas/Verduras,unidad,2.66,0.0,2.66,52,138.32,Efectivo,False,1,Monday
+2024-01-22,Manta,Costa,TIA,Cloro,Limpieza,litro,7.74,0.0,7.74,77,595.98,Tarjeta credito,False,1,Monday
+2024-01-22,Quito,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,15.05,0.0,15.05,35,526.75,Transferencia,False,1,Monday
+2024-01-22,Guayaquil,Costa,AKI,Aceite de girasol,Aceites,litro,2.75,0.05,2.61,58,151.38,Tarjeta credito,False,1,Monday
+2024-01-22,Manta,Costa,TIA,Leche UHT,Lacteos,litro,3.95,0.15,3.36,45,151.2,Efectivo,False,1,Monday
+2024-01-22,Machala,Costa,Supermaxi,Cerveza Pilsener,Bebidas,botella,9.66,0.0,9.66,23,222.18,Tarjeta credito,False,1,Monday
+2024-01-22,Guayaquil,Costa,TIA,Papa chaucha,Frutas/Verduras,libra,11.32,0.05,10.75,50,537.5,Efectivo,False,1,Monday
+2024-01-22,Quito,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,11.75,0.1,10.58,41,433.78,Efectivo,False,1,Monday
+2024-01-22,Cuenca,Sierra,Supermaxi,Tomate riñon,Frutas/Verduras,libra,2.74,0.0,2.74,28,76.72,Transferencia,False,1,Monday
+2024-01-22,Guayaquil,Costa,Supermaxi,Leche UHT,Lacteos,litro,8.42,0.15,7.16,44,315.04,Efectivo,False,1,Monday
+2024-01-22,Quito,Sierra,AKI,Platano verde,Frutas/Verduras,libra,15.94,0.0,15.94,73,1163.62,Transferencia,False,1,Monday
+2024-01-22,Quito,Sierra,TUTI,Cebolla blanca,Frutas/Verduras,libra,6.07,0.1,5.46,63,343.98,Tarjeta debito,False,1,Monday
+2024-01-23,Loja,Sierra,Supermaxi,Jabon de lavanderia,Limpieza,unidad,0.93,0.0,0.93,59,54.87,Tarjeta credito,False,1,Tuesday
+2024-01-23,Cuenca,Sierra,TIA,Gaseosa Coca-Cola,Bebidas,botella,14.26,0.0,14.26,62,884.12,Tarjeta debito,False,1,Tuesday
+2024-01-23,Guayaquil,Costa,AKI,Papa chaucha,Frutas/Verduras,libra,13.05,0.05,12.4,25,310.0,Tarjeta credito,False,1,Tuesday
+2024-01-23,Manta,Costa,Supermaxi,Pan de molde,Panaderia,unidad,8.12,0.05,7.71,45,346.95,Transferencia,False,1,Tuesday
+2024-01-23,Manta,Costa,TIA,Aceite de girasol,Aceites,litro,7.78,0.15,6.61,11,72.71,Tarjeta debito,False,1,Tuesday
+2024-01-23,Loja,Sierra,Supermaxi,Aguacate hass,Frutas/Verduras,unidad,6.81,0.0,6.81,32,217.92,Transferencia,False,1,Tuesday
+2024-01-23,Portoviejo,Costa,AKI,Gaseosa Coca-Cola,Bebidas,botella,8.55,0.0,8.55,61,521.55,Tarjeta credito,False,1,Tuesday
+2024-01-23,Machala,Costa,AKI,Arroz superior,Granos,libra,0.75,0.0,0.75,60,45.0,Efectivo,False,1,Tuesday
+2024-01-23,Machala,Costa,TIA,Cebolla blanca,Frutas/Verduras,libra,7.72,0.05,7.33,80,586.4,Transferencia,False,1,Tuesday
+2024-01-23,Guayaquil,Costa,TIA,Tomate riñon,Frutas/Verduras,libra,7.5,0.0,7.5,60,450.0,Tarjeta debito,False,1,Tuesday
+2024-01-23,Ambato,Sierra,Supermaxi,Leche UHT,Lacteos,litro,10.14,0.0,10.14,53,537.42,Tarjeta credito,False,1,Tuesday
+2024-01-23,Ambato,Sierra,TUTI,Platano verde,Frutas/Verduras,libra,9.23,0.0,9.23,14,129.22,Transferencia,False,1,Tuesday
+2024-01-24,Machala,Costa,TUTI,Papa chaucha,Frutas/Verduras,libra,11.42,0.0,11.42,76,867.92,Tarjeta credito,False,1,Wednesday
+2024-01-24,Machala,Costa,Supermaxi,Arroz superior,Granos,libra,7.44,0.0,7.44,48,357.12,Efectivo,False,1,Wednesday
+2024-01-24,Ambato,Sierra,Supermaxi,Atun enlatado,Enlatados,unidad,5.81,0.1,5.23,80,418.4,Transferencia,False,1,Wednesday
+2024-01-24,Manta,Costa,TUTI,Atun enlatado,Enlatados,unidad,11.1,0.1,9.99,37,369.63,Efectivo,False,1,Wednesday
+2024-01-24,Cuenca,Sierra,TIA,Galletas de soda,Galletas,paquete,9.6,0.0,9.6,71,681.6,Transferencia,False,1,Wednesday
+2024-01-24,Quito,Sierra,TUTI,Cloro,Limpieza,litro,1.42,0.05,1.35,38,51.3,Transferencia,False,1,Wednesday
+2024-01-24,Loja,Sierra,Supermaxi,Leche UHT,Lacteos,litro,13.46,0.05,12.79,59,754.61,Transferencia,False,1,Wednesday
+2024-01-24,Portoviejo,Costa,TIA,Pasta de dientes,Cuidado personal,unidad,10.98,0.0,10.98,19,208.62,Tarjeta debito,False,1,Wednesday
+2024-01-24,Cuenca,Sierra,AKI,Papel higienico,Limpieza,paquete,11.02,0.1,9.92,76,753.92,Tarjeta credito,False,1,Wednesday
+2024-01-24,Manta,Costa,TUTI,Azucar blanca,Endulzantes,libra,6.89,0.05,6.55,52,340.6,Tarjeta debito,False,1,Wednesday
+2024-01-24,Loja,Sierra,TIA,Cerveza Pilsener,Bebidas,botella,11.47,0.1,10.32,52,536.64,Transferencia,False,1,Wednesday
+2024-01-25,Cuenca,Sierra,TIA,Leche UHT,Lacteos,litro,3.27,0.0,3.27,7,22.89,Efectivo,False,1,Thursday
+2024-01-25,Cuenca,Sierra,TUTI,Papel higienico,Limpieza,paquete,6.82,0.0,6.82,73,497.86,Efectivo,False,1,Thursday
+2024-01-25,Machala,Costa,Supermaxi,Pan integral,Panaderia,unidad,9.5,0.0,9.5,13,123.5,Transferencia,False,1,Thursday
+2024-01-25,Cuenca,Sierra,TUTI,Cloro,Limpieza,litro,3.17,0.0,3.17,37,117.29,Efectivo,False,1,Thursday
+2024-01-25,Guayaquil,Costa,TUTI,Huevos blancos,Lacteos,docena,2.96,0.0,2.96,33,97.68,Efectivo,False,1,Thursday
+2024-01-25,Cuenca,Sierra,TIA,Leche UHT,Lacteos,litro,3.43,0.0,3.43,67,229.81,Efectivo,False,1,Thursday
+2024-01-25,Portoviejo,Costa,TIA,Agua mineral,Bebidas,botella,14.65,0.0,14.65,55,805.75,Transferencia,False,1,Thursday
+2024-01-25,Machala,Costa,AKI,Detergente liquido,Limpieza,litro,4.15,0.0,4.15,20,83.0,Tarjeta credito,False,1,Thursday
+2024-01-25,Guayaquil,Costa,TUTI,Atun enlatado,Enlatados,unidad,8.87,0.05,8.43,29,244.47,Tarjeta debito,False,1,Thursday
+2024-01-25,Cuenca,Sierra,Supermaxi,Papel higienico,Limpieza,paquete,2.05,0.15,1.74,30,52.2,Efectivo,False,1,Thursday
+2024-01-25,Ambato,Sierra,Supermaxi,Shampoo,Cuidado personal,unidad,3.96,0.0,3.96,24,95.04,Efectivo,False,1,Thursday
+2024-01-26,Quito,Sierra,AKI,Galletas de soda,Galletas,paquete,15.42,0.0,15.42,33,508.86,Tarjeta debito,False,1,Friday
+2024-01-26,Manta,Costa,Supermaxi,Jabon de lavanderia,Limpieza,unidad,0.86,0.0,0.86,63,54.18,Transferencia,False,1,Friday
+2024-01-26,Portoviejo,Costa,Supermaxi,Huevos blancos,Lacteos,docena,0.51,0.1,0.46,59,27.14,Tarjeta debito,False,1,Friday
+2024-01-26,Ambato,Sierra,TUTI,Pasta de dientes,Cuidado personal,unidad,11.83,0.0,11.83,40,473.2,Efectivo,False,1,Friday
+2024-01-26,Portoviejo,Costa,TIA,Leche UHT,Lacteos,litro,13.9,0.0,13.9,34,472.6,Tarjeta credito,False,1,Friday
+2024-01-26,Quito,Sierra,TIA,Yogurt natural,Lacteos,unidad,4.51,0.0,4.51,43,193.93,Tarjeta credito,False,1,Friday
+2024-01-26,Ambato,Sierra,AKI,Detergente liquido,Limpieza,litro,10.56,0.0,10.56,67,707.52,Efectivo,False,1,Friday
+2024-01-26,Ambato,Sierra,Supermaxi,Cerveza Pilsener,Bebidas,botella,5.84,0.0,5.84,68,397.12,Tarjeta debito,False,1,Friday
+2024-01-26,Ambato,Sierra,AKI,Shampoo,Cuidado personal,unidad,11.92,0.0,11.92,80,953.6,Transferencia,False,1,Friday
+2024-01-26,Guayaquil,Costa,TIA,Queso fresco,Lacteos,libra,12.35,0.05,11.73,36,422.28,Efectivo,False,1,Friday
+2024-01-26,Machala,Costa,TIA,Gaseosa Coca-Cola,Bebidas,botella,0.82,0.15,0.7,13,9.1,Transferencia,False,1,Friday
+2024-01-27,Machala,Costa,TUTI,Shampoo,Cuidado personal,unidad,12.67,0.0,12.67,42,532.14,Efectivo,False,1,Saturday
+2024-01-27,Manta,Costa,Supermaxi,Shampoo,Cuidado personal,unidad,12.1,0.1,10.89,25,272.25,Tarjeta credito,False,1,Saturday
+2024-01-27,Guayaquil,Costa,Supermaxi,Tomate riñon,Frutas/Verduras,libra,10.0,0.1,9.0,66,594.0,Tarjeta debito,False,1,Saturday
+2024-01-27,Cuenca,Sierra,Supermaxi,Queso fresco,Lacteos,libra,6.07,0.15,5.16,48,247.68,Transferencia,False,1,Saturday
+2024-01-27,Guayaquil,Costa,TIA,Arroz superior,Granos,libra,7.82,0.0,7.82,20,156.4,Transferencia,False,1,Saturday
+2024-01-27,Portoviejo,Costa,TIA,Aceite de girasol,Aceites,litro,11.75,0.15,9.99,35,349.65,Tarjeta credito,False,1,Saturday
+2024-01-27,Loja,Sierra,TUTI,Pan integral,Panaderia,unidad,9.43,0.05,8.96,31,277.76,Efectivo,False,1,Saturday
+2024-01-28,Guayaquil,Costa,Supermaxi,Atun enlatado,Enlatados,unidad,1.04,0.05,0.99,16,15.84,Tarjeta debito,False,1,Sunday
+2024-01-28,Portoviejo,Costa,TUTI,Shampoo,Cuidado personal,unidad,4.34,0.1,3.91,59,230.69,Tarjeta debito,False,1,Sunday
+2024-01-28,Loja,Sierra,TIA,Cafe instantaneo,Bebidas,frasco,3.81,0.05,3.62,21,76.02,Efectivo,False,1,Sunday
+2024-01-28,Cuenca,Sierra,AKI,Atun enlatado,Enlatados,unidad,14.73,0.0,14.73,59,869.07,Tarjeta debito,False,1,Sunday
+2024-01-28,Quito,Sierra,TIA,Gaseosa Coca-Cola,Bebidas,botella,15.38,0.1,13.84,31,429.04,Tarjeta credito,False,1,Sunday
+2024-01-28,Portoviejo,Costa,TIA,Papel higienico,Limpieza,paquete,13.41,0.0,13.41,23,308.43,Transferencia,False,1,Sunday
+2024-01-28,Guayaquil,Costa,TIA,Queso fresco,Lacteos,libra,11.39,0.0,11.39,57,649.23,Tarjeta debito,False,1,Sunday
+2024-01-28,Loja,Sierra,TIA,Arroz superior,Granos,libra,4.92,0.1,4.43,49,217.07,Transferencia,False,1,Sunday
+2024-01-28,Guayaquil,Costa,TUTI,Papel higienico,Limpieza,paquete,9.01,0.0,9.01,60,540.6,Efectivo,False,1,Sunday
+2024-01-28,Ambato,Sierra,TIA,Leche UHT,Lacteos,litro,10.75,0.0,10.75,6,64.5,Transferencia,False,1,Sunday
+2024-01-28,Machala,Costa,TIA,Platano verde,Frutas/Verduras,libra,7.89,0.1,7.1,77,546.7,Efectivo,False,1,Sunday
+2024-01-28,Portoviejo,Costa,TUTI,Aceite de girasol,Aceites,litro,5.89,0.0,5.89,43,253.27,Tarjeta credito,False,1,Sunday
+2024-01-29,Ambato,Sierra,AKI,Shampoo,Cuidado personal,unidad,8.24,0.0,8.24,12,98.88,Transferencia,False,1,Monday
+2024-01-29,Loja,Sierra,TIA,Arroz superior,Granos,libra,3.14,0.0,3.14,45,141.3,Efectivo,False,1,Monday
+2024-01-29,Portoviejo,Costa,Supermaxi,Aguacate hass,Frutas/Verduras,unidad,2.24,0.0,2.24,29,64.96,Efectivo,False,1,Monday
+2024-01-29,Portoviejo,Costa,AKI,Shampoo,Cuidado personal,unidad,5.77,0.0,5.77,11,63.47,Transferencia,False,1,Monday
+2024-01-29,Quito,Sierra,AKI,Azucar blanca,Endulzantes,libra,3.72,0.15,3.16,61,192.76,Tarjeta credito,False,1,Monday
+2024-01-29,Quito,Sierra,TUTI,Aguacate hass,Frutas/Verduras,unidad,13.91,0.1,12.52,32,400.64,Tarjeta debito,False,1,Monday
+2024-01-29,Ambato,Sierra,TIA,Cloro,Limpieza,litro,10.31,0.0,10.31,36,371.16,Tarjeta credito,False,1,Monday
+2024-01-29,Loja,Sierra,TIA,Platano verde,Frutas/Verduras,libra,14.19,0.0,14.19,40,567.6,Tarjeta debito,False,1,Monday
+2024-01-29,Guayaquil,Costa,TIA,Pasta de dientes,Cuidado personal,unidad,12.15,0.1,10.94,36,393.84,Tarjeta debito,False,1,Monday
+2024-01-29,Machala,Costa,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,7.75,0.15,6.59,64,421.76,Efectivo,False,1,Monday
+2024-01-29,Manta,Costa,AKI,Detergente liquido,Limpieza,litro,12.4,0.1,11.16,34,379.44,Efectivo,False,1,Monday
+2024-01-29,Guayaquil,Costa,Supermaxi,Huevos blancos,Lacteos,docena,14.2,0.15,12.07,65,784.55,Tarjeta debito,False,1,Monday
+2024-01-29,Quito,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,5.11,0.0,5.11,40,204.4,Tarjeta credito,False,1,Monday
+2024-01-29,Ambato,Sierra,TUTI,Atun enlatado,Enlatados,unidad,1.24,0.0,1.24,72,89.28,Tarjeta debito,False,1,Monday
+2024-01-29,Guayaquil,Costa,TIA,Jabon de lavanderia,Limpieza,unidad,8.58,0.0,8.58,64,549.12,Tarjeta debito,False,1,Monday
+2024-01-29,Portoviejo,Costa,Supermaxi,Detergente liquido,Limpieza,litro,2.98,0.05,2.83,48,135.84,Tarjeta credito,False,1,Monday
+2024-01-30,Cuenca,Sierra,TUTI,Leche UHT,Lacteos,litro,5.75,0.15,4.89,20,97.8,Transferencia,False,1,Tuesday
+2024-01-30,Manta,Costa,TIA,Jabon de lavanderia,Limpieza,unidad,13.47,0.15,11.45,10,114.5,Tarjeta debito,False,1,Tuesday
+2024-01-30,Loja,Sierra,AKI,Tomate riñon,Frutas/Verduras,libra,5.11,0.0,5.11,39,199.29,Efectivo,False,1,Tuesday
+2024-01-30,Portoviejo,Costa,AKI,Yogurt natural,Lacteos,unidad,1.09,0.0,1.09,67,73.03,Efectivo,False,1,Tuesday
+2024-01-30,Quito,Sierra,Supermaxi,Arroz superior,Granos,libra,13.58,0.0,13.58,41,556.78,Tarjeta credito,False,1,Tuesday
+2024-01-30,Cuenca,Sierra,AKI,Cebolla blanca,Frutas/Verduras,libra,2.99,0.0,2.99,38,113.62,Transferencia,False,1,Tuesday
+2024-01-30,Guayaquil,Costa,Supermaxi,Cafe instantaneo,Bebidas,frasco,2.64,0.0,2.64,66,174.24,Efectivo,False,1,Tuesday
+2024-01-30,Loja,Sierra,AKI,Agua mineral,Bebidas,botella,2.71,0.05,2.57,47,120.79,Transferencia,False,1,Tuesday
+2024-01-30,Cuenca,Sierra,TIA,Shampoo,Cuidado personal,unidad,6.25,0.1,5.62,44,247.28,Transferencia,False,1,Tuesday
+2024-01-30,Cuenca,Sierra,TIA,Aguacate hass,Frutas/Verduras,unidad,11.08,0.0,11.08,71,786.68,Transferencia,False,1,Tuesday
+2024-01-30,Loja,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,1.65,0.0,1.65,48,79.2,Tarjeta credito,False,1,Tuesday
+2024-01-30,Guayaquil,Costa,Supermaxi,Platano verde,Frutas/Verduras,libra,9.42,0.0,9.42,33,310.86,Tarjeta credito,False,1,Tuesday
+2024-01-30,Guayaquil,Costa,AKI,Queso fresco,Lacteos,libra,0.87,0.0,0.87,75,65.25,Tarjeta debito,False,1,Tuesday
+2024-01-30,Machala,Costa,TUTI,Huevos blancos,Lacteos,docena,7.3,0.05,6.93,61,422.73,Tarjeta debito,False,1,Tuesday
+2024-01-30,Manta,Costa,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,3.38,0.0,3.38,46,155.48,Efectivo,False,1,Tuesday
+2024-01-30,Quito,Sierra,TIA,Cebolla blanca,Frutas/Verduras,libra,4.02,0.0,4.02,23,92.46,Tarjeta credito,False,1,Tuesday
+2024-01-30,Portoviejo,Costa,Supermaxi,Cerveza Pilsener,Bebidas,botella,7.64,0.0,7.64,28,213.92,Tarjeta credito,False,1,Tuesday
+2024-01-31,Loja,Sierra,Supermaxi,Papa chaucha,Frutas/Verduras,libra,12.48,0.0,12.48,46,574.08,Tarjeta debito,False,1,Wednesday
+2024-01-31,Ambato,Sierra,TUTI,Detergente liquido,Limpieza,litro,1.02,0.0,1.02,8,8.16,Transferencia,False,1,Wednesday
+2024-01-31,Loja,Sierra,TUTI,Galletas de soda,Galletas,paquete,13.3,0.1,11.97,51,610.47,Tarjeta credito,False,1,Wednesday
+2024-01-31,Manta,Costa,AKI,Cafe instantaneo,Bebidas,frasco,12.57,0.0,12.57,54,678.78,Transferencia,False,1,Wednesday
+2024-01-31,Cuenca,Sierra,TIA,Cafe instantaneo,Bebidas,frasco,4.71,0.0,4.71,38,178.98,Transferencia,False,1,Wednesday
+2024-01-31,Guayaquil,Costa,AKI,Atun enlatado,Enlatados,unidad,8.31,0.15,7.06,16,112.96,Efectivo,False,1,Wednesday
+2024-01-31,Quito,Sierra,Supermaxi,Cafe instantaneo,Bebidas,frasco,8.6,0.05,8.17,14,114.38,Transferencia,False,1,Wednesday
+2024-01-31,Guayaquil,Costa,Supermaxi,Cloro,Limpieza,litro,6.24,0.15,5.3,6,31.8,Tarjeta debito,False,1,Wednesday
+2024-01-31,Ambato,Sierra,Supermaxi,Cloro,Limpieza,litro,4.79,0.0,4.79,11,52.69,Transferencia,False,1,Wednesday
+2024-01-31,Guayaquil,Costa,TUTI,Pasta de dientes,Cuidado personal,unidad,2.71,0.1,2.44,47,114.68,Efectivo,False,1,Wednesday
+2024-01-31,Machala,Costa,TUTI,Galletas de soda,Galletas,paquete,4.87,0.1,4.38,11,48.18,Transferencia,False,1,Wednesday
+2024-01-31,Machala,Costa,AKI,Yogurt natural,Lacteos,unidad,5.61,0.0,5.61,69,387.09,Efectivo,False,1,Wednesday
+2024-01-31,Ambato,Sierra,AKI,Cloro,Limpieza,litro,5.59,0.0,5.59,23,128.57,Efectivo,False,1,Wednesday
+2024-01-31,Ambato,Sierra,Supermaxi,Yogurt natural,Lacteos,unidad,11.19,0.0,11.19,35,391.65,Tarjeta credito,False,1,Wednesday
+2024-01-31,Ambato,Sierra,TUTI,Cafe instantaneo,Bebidas,frasco,10.27,0.0,10.27,51,523.77,Efectivo,False,1,Wednesday
+2024-01-31,Guayaquil,Costa,TIA,Huevos blancos,Lacteos,docena,2.6,0.0,2.6,50,130.0,Tarjeta credito,False,1,Wednesday
+2024-01-31,Portoviejo,Costa,TIA,Papel higienico,Limpieza,paquete,9.32,0.05,8.85,68,601.8,Tarjeta debito,False,1,Wednesday
+2024-01-31,Cuenca,Sierra,TUTI,Jabon de lavanderia,Limpieza,unidad,3.04,0.05,2.89,53,153.17,Transferencia,False,1,Wednesday
+2024-01-31,Loja,Sierra,Supermaxi,Tomate riñon,Frutas/Verduras,libra,14.03,0.0,14.03,29,406.87,Transferencia,False,1,Wednesday
+2024-01-31,Loja,Sierra,TIA,Cerveza Pilsener,Bebidas,botella,6.24,0.1,5.62,47,264.14,Efectivo,False,1,Wednesday
+2024-01-31,Loja,Sierra,AKI,Galletas de soda,Galletas,paquete,2.01,0.0,2.01,72,144.72,Transferencia,False,1,Wednesday
+2024-01-31,Quito,Sierra,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,10.91,0.0,10.91,21,229.11,Tarjeta credito,False,1,Wednesday
+2024-02-01,Portoviejo,Costa,AKI,Papel higienico,Limpieza,paquete,0.71,0.0,0.71,59,41.89,Tarjeta debito,False,2,Thursday
+2024-02-01,Manta,Costa,Supermaxi,Pan integral,Panaderia,unidad,0.67,0.0,0.67,31,20.77,Efectivo,False,2,Thursday
+2024-02-01,Portoviejo,Costa,Supermaxi,Atun enlatado,Enlatados,unidad,12.49,0.1,11.24,10,112.4,Transferencia,False,2,Thursday
+2024-02-01,Manta,Costa,AKI,Tomate riñon,Frutas/Verduras,libra,8.41,0.05,7.99,29,231.71,Tarjeta credito,False,2,Thursday
+2024-02-01,Portoviejo,Costa,Supermaxi,Huevos blancos,Lacteos,docena,10.47,0.0,10.47,63,659.61,Transferencia,False,2,Thursday
+2024-02-01,Guayaquil,Costa,TIA,Aceite de girasol,Aceites,litro,7.53,0.0,7.53,11,82.83,Efectivo,False,2,Thursday
+2024-02-01,Cuenca,Sierra,TUTI,Pasta de dientes,Cuidado personal,unidad,4.12,0.0,4.12,46,189.52,Transferencia,False,2,Thursday
+2024-02-01,Guayaquil,Costa,TUTI,Cerveza Pilsener,Bebidas,botella,6.86,0.05,6.52,77,502.04,Efectivo,False,2,Thursday
+2024-02-01,Loja,Sierra,TIA,Jabon de lavanderia,Limpieza,unidad,11.01,0.1,9.91,76,753.16,Tarjeta debito,False,2,Thursday
+2024-02-01,Ambato,Sierra,Supermaxi,Galletas de soda,Galletas,paquete,11.68,0.0,11.68,61,712.48,Efectivo,False,2,Thursday
+2024-02-01,Portoviejo,Costa,TUTI,Cafe instantaneo,Bebidas,frasco,5.89,0.0,5.89,16,94.24,Tarjeta debito,False,2,Thursday
+2024-02-01,Cuenca,Sierra,Supermaxi,Aguacate hass,Frutas/Verduras,unidad,3.39,0.0,3.39,72,244.08,Efectivo,False,2,Thursday
+2024-02-01,Loja,Sierra,TIA,Shampoo,Cuidado personal,unidad,11.7,0.0,11.7,42,491.4,Efectivo,False,2,Thursday
+2024-02-02,Quito,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,1.69,0.05,1.61,27,43.47,Efectivo,False,2,Friday
+2024-02-02,Cuenca,Sierra,AKI,Cebolla blanca,Frutas/Verduras,libra,1.85,0.0,1.85,51,94.35,Efectivo,False,2,Friday
+2024-02-02,Guayaquil,Costa,TUTI,Huevos blancos,Lacteos,docena,15.58,0.0,15.58,5,77.9,Efectivo,False,2,Friday
+2024-02-02,Ambato,Sierra,Supermaxi,Leche UHT,Lacteos,litro,9.75,0.15,8.29,63,522.27,Efectivo,False,2,Friday
+2024-02-02,Loja,Sierra,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,8.12,0.0,8.12,80,649.6,Efectivo,False,2,Friday
+2024-02-02,Guayaquil,Costa,Supermaxi,Cloro,Limpieza,litro,14.63,0.1,13.17,29,381.93,Efectivo,False,2,Friday
+2024-02-02,Portoviejo,Costa,AKI,Aceite de girasol,Aceites,litro,11.66,0.15,9.91,46,455.86,Tarjeta debito,False,2,Friday
+2024-02-02,Loja,Sierra,TIA,Detergente liquido,Limpieza,litro,13.69,0.0,13.69,55,752.95,Tarjeta credito,False,2,Friday
+2024-02-02,Cuenca,Sierra,TUTI,Cloro,Limpieza,litro,3.28,0.0,3.28,72,236.16,Tarjeta credito,False,2,Friday
+2024-02-03,Manta,Costa,Supermaxi,Platano verde,Frutas/Verduras,libra,4.14,0.0,4.14,38,157.32,Tarjeta credito,False,2,Saturday
+2024-02-03,Manta,Costa,AKI,Aceite de girasol,Aceites,litro,9.79,0.0,9.79,40,391.6,Tarjeta credito,False,2,Saturday
+2024-02-03,Guayaquil,Costa,TIA,Gaseosa Coca-Cola,Bebidas,botella,8.96,0.0,8.96,69,618.24,Tarjeta debito,False,2,Saturday
+2024-02-03,Quito,Sierra,TIA,Platano verde,Frutas/Verduras,libra,5.76,0.1,5.18,21,108.78,Tarjeta debito,False,2,Saturday
+2024-02-03,Ambato,Sierra,TIA,Arroz superior,Granos,libra,14.62,0.0,14.62,30,438.6,Tarjeta debito,False,2,Saturday
+2024-02-03,Guayaquil,Costa,Supermaxi,Atun enlatado,Enlatados,unidad,3.65,0.0,3.65,30,109.5,Tarjeta debito,False,2,Saturday
+2024-02-03,Manta,Costa,TUTI,Atun enlatado,Enlatados,unidad,7.05,0.0,7.05,64,451.2,Efectivo,False,2,Saturday
+2024-02-03,Guayaquil,Costa,TIA,Detergente liquido,Limpieza,litro,5.16,0.0,5.16,45,232.2,Efectivo,False,2,Saturday
+2024-02-03,Manta,Costa,Supermaxi,Queso fresco,Lacteos,libra,7.95,0.0,7.95,43,341.85,Tarjeta debito,False,2,Saturday
+2024-02-03,Machala,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,9.33,0.0,9.33,45,419.85,Tarjeta credito,False,2,Saturday
+2024-02-03,Loja,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,3.21,0.0,3.21,10,32.1,Transferencia,False,2,Saturday
+2024-02-03,Loja,Sierra,AKI,Cloro,Limpieza,litro,14.12,0.05,13.41,19,254.79,Tarjeta debito,False,2,Saturday
+2024-02-03,Portoviejo,Costa,Supermaxi,Huevos blancos,Lacteos,docena,13.75,0.1,12.38,20,247.6,Tarjeta credito,False,2,Saturday
+2024-02-04,Manta,Costa,AKI,Platano verde,Frutas/Verduras,libra,10.49,0.15,8.92,76,677.92,Tarjeta debito,False,2,Sunday
+2024-02-04,Portoviejo,Costa,TUTI,Pasta de dientes,Cuidado personal,unidad,12.84,0.15,10.91,64,698.24,Tarjeta debito,False,2,Sunday
+2024-02-04,Machala,Costa,AKI,Pasta de dientes,Cuidado personal,unidad,9.28,0.15,7.89,55,433.95,Transferencia,False,2,Sunday
+2024-02-04,Guayaquil,Costa,AKI,Cloro,Limpieza,litro,1.85,0.05,1.76,25,44.0,Transferencia,False,2,Sunday
+2024-02-04,Machala,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,7.24,0.15,6.15,80,492.0,Tarjeta credito,False,2,Sunday
+2024-02-04,Portoviejo,Costa,Supermaxi,Galletas de soda,Galletas,paquete,11.52,0.0,11.52,31,357.12,Tarjeta debito,False,2,Sunday
+2024-02-04,Cuenca,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,6.31,0.1,5.68,63,357.84,Transferencia,False,2,Sunday
+2024-02-04,Cuenca,Sierra,AKI,Leche UHT,Lacteos,litro,5.68,0.0,5.68,61,346.48,Efectivo,False,2,Sunday
+2024-02-04,Machala,Costa,TUTI,Pan de molde,Panaderia,unidad,12.61,0.05,11.98,70,838.6,Tarjeta debito,False,2,Sunday
+2024-02-04,Portoviejo,Costa,TUTI,Platano verde,Frutas/Verduras,libra,3.09,0.0,3.09,73,225.57,Tarjeta credito,False,2,Sunday
+2024-02-04,Loja,Sierra,AKI,Galletas de soda,Galletas,paquete,14.05,0.0,14.05,69,969.45,Efectivo,False,2,Sunday
+2024-02-04,Cuenca,Sierra,TIA,Aguacate hass,Frutas/Verduras,unidad,10.22,0.0,10.22,30,306.6,Tarjeta debito,False,2,Sunday
+2024-02-04,Portoviejo,Costa,AKI,Jabon de lavanderia,Limpieza,unidad,11.59,0.0,11.59,79,915.61,Transferencia,False,2,Sunday
+2024-02-05,Cuenca,Sierra,Supermaxi,Azucar blanca,Endulzantes,libra,8.02,0.05,7.62,61,464.82,Tarjeta debito,False,2,Monday
+2024-02-05,Manta,Costa,Supermaxi,Cerveza Pilsener,Bebidas,botella,13.52,0.0,13.52,78,1054.56,Transferencia,False,2,Monday
+2024-02-05,Guayaquil,Costa,TUTI,Cebolla blanca,Frutas/Verduras,libra,12.7,0.1,11.43,53,605.79,Transferencia,False,2,Monday
+2024-02-05,Loja,Sierra,AKI,Pan de molde,Panaderia,unidad,4.54,0.1,4.09,13,53.17,Tarjeta credito,False,2,Monday
+2024-02-05,Cuenca,Sierra,TUTI,Yogurt natural,Lacteos,unidad,3.64,0.0,3.64,66,240.24,Tarjeta credito,False,2,Monday
+2024-02-05,Manta,Costa,AKI,Papa chaucha,Frutas/Verduras,libra,3.53,0.1,3.18,69,219.42,Efectivo,False,2,Monday
+2024-02-05,Guayaquil,Costa,AKI,Agua mineral,Bebidas,botella,7.91,0.05,7.51,20,150.2,Tarjeta credito,False,2,Monday
+2024-02-05,Cuenca,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,10.54,0.0,10.54,12,126.48,Tarjeta debito,False,2,Monday
+2024-02-05,Machala,Costa,AKI,Cafe instantaneo,Bebidas,frasco,2.42,0.0,2.42,40,96.8,Tarjeta credito,False,2,Monday
+2024-02-05,Machala,Costa,TUTI,Aceite de girasol,Aceites,litro,9.71,0.1,8.74,75,655.5,Tarjeta debito,False,2,Monday
+2024-02-05,Quito,Sierra,TUTI,Huevos blancos,Lacteos,docena,4.49,0.0,4.49,44,197.56,Transferencia,False,2,Monday
+2024-02-05,Portoviejo,Costa,AKI,Pan integral,Panaderia,unidad,1.18,0.0,1.18,14,16.52,Efectivo,False,2,Monday
+2024-02-05,Portoviejo,Costa,TIA,Tomate riñon,Frutas/Verduras,libra,4.01,0.0,4.01,25,100.25,Efectivo,False,2,Monday
+2024-02-06,Cuenca,Sierra,TIA,Huevos blancos,Lacteos,docena,1.28,0.0,1.28,51,65.28,Tarjeta debito,False,2,Tuesday
+2024-02-06,Cuenca,Sierra,AKI,Atun enlatado,Enlatados,unidad,6.47,0.15,5.5,68,374.0,Transferencia,False,2,Tuesday
+2024-02-06,Loja,Sierra,Supermaxi,Huevos blancos,Lacteos,docena,7.42,0.0,7.42,30,222.6,Tarjeta credito,False,2,Tuesday
+2024-02-06,Portoviejo,Costa,AKI,Detergente liquido,Limpieza,litro,0.97,0.0,0.97,41,39.77,Transferencia,False,2,Tuesday
+2024-02-06,Portoviejo,Costa,Supermaxi,Platano verde,Frutas/Verduras,libra,8.5,0.0,8.5,50,425.0,Tarjeta credito,False,2,Tuesday
+2024-02-06,Machala,Costa,TUTI,Gaseosa Coca-Cola,Bebidas,botella,5.15,0.05,4.89,29,141.81,Tarjeta credito,False,2,Tuesday
+2024-02-06,Loja,Sierra,TUTI,Aceite de girasol,Aceites,litro,7.99,0.0,7.99,39,311.61,Tarjeta credito,False,2,Tuesday
+2024-02-06,Quito,Sierra,Supermaxi,Cloro,Limpieza,litro,1.62,0.0,1.62,64,103.68,Tarjeta credito,False,2,Tuesday
+2024-02-06,Loja,Sierra,Supermaxi,Azucar blanca,Endulzantes,libra,9.4,0.15,7.99,71,567.29,Efectivo,False,2,Tuesday
+2024-02-06,Portoviejo,Costa,Supermaxi,Huevos blancos,Lacteos,docena,0.66,0.0,0.66,71,46.86,Tarjeta debito,False,2,Tuesday
+2024-02-06,Loja,Sierra,AKI,Pan de molde,Panaderia,unidad,12.68,0.0,12.68,24,304.32,Tarjeta debito,False,2,Tuesday
+2024-02-06,Portoviejo,Costa,AKI,Agua mineral,Bebidas,botella,1.03,0.15,0.88,29,25.52,Tarjeta credito,False,2,Tuesday
+2024-02-06,Guayaquil,Costa,TUTI,Tomate riñon,Frutas/Verduras,libra,12.41,0.0,12.41,39,483.99,Tarjeta debito,False,2,Tuesday
+2024-02-07,Ambato,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,6.27,0.15,5.33,48,255.84,Transferencia,False,2,Wednesday
+2024-02-07,Cuenca,Sierra,AKI,Galletas de soda,Galletas,paquete,6.19,0.0,6.19,80,495.2,Tarjeta debito,False,2,Wednesday
+2024-02-07,Quito,Sierra,Supermaxi,Shampoo,Cuidado personal,unidad,10.64,0.0,10.64,14,148.96,Efectivo,False,2,Wednesday
+2024-02-07,Cuenca,Sierra,Supermaxi,Queso fresco,Lacteos,libra,12.05,0.0,12.05,74,891.7,Tarjeta debito,False,2,Wednesday
+2024-02-07,Loja,Sierra,TIA,Huevos blancos,Lacteos,docena,8.6,0.0,8.6,69,593.4,Tarjeta credito,False,2,Wednesday
+2024-02-07,Portoviejo,Costa,AKI,Detergente liquido,Limpieza,litro,6.6,0.0,6.6,42,277.2,Tarjeta debito,False,2,Wednesday
+2024-02-07,Machala,Costa,TUTI,Papa chaucha,Frutas/Verduras,libra,4.67,0.15,3.97,42,166.74,Tarjeta credito,False,2,Wednesday
+2024-02-07,Cuenca,Sierra,TIA,Shampoo,Cuidado personal,unidad,10.59,0.1,9.53,37,352.61,Transferencia,False,2,Wednesday
+2024-02-07,Cuenca,Sierra,TUTI,Detergente liquido,Limpieza,litro,3.2,0.0,3.2,53,169.6,Transferencia,False,2,Wednesday
+2024-02-07,Quito,Sierra,TIA,Detergente liquido,Limpieza,litro,13.27,0.15,11.28,10,112.8,Tarjeta credito,False,2,Wednesday
+2024-02-07,Machala,Costa,Supermaxi,Detergente liquido,Limpieza,litro,3.78,0.0,3.78,57,215.46,Transferencia,False,2,Wednesday
+2024-02-07,Manta,Costa,Supermaxi,Aceite de girasol,Aceites,litro,8.81,0.0,8.81,58,510.98,Efectivo,False,2,Wednesday
+2024-02-08,Guayaquil,Costa,TUTI,Pasta de dientes,Cuidado personal,unidad,5.04,0.15,4.28,11,47.08,Transferencia,False,2,Thursday
+2024-02-08,Machala,Costa,AKI,Agua mineral,Bebidas,botella,7.5,0.0,7.5,56,420.0,Transferencia,False,2,Thursday
+2024-02-08,Loja,Sierra,Supermaxi,Galletas de soda,Galletas,paquete,0.59,0.15,0.5,50,25.0,Transferencia,False,2,Thursday
+2024-02-08,Ambato,Sierra,Supermaxi,Cafe instantaneo,Bebidas,frasco,3.53,0.0,3.53,47,165.91,Efectivo,False,2,Thursday
+2024-02-08,Manta,Costa,TUTI,Arroz superior,Granos,libra,9.89,0.0,9.89,64,632.96,Transferencia,False,2,Thursday
+2024-02-08,Quito,Sierra,AKI,Atun enlatado,Enlatados,unidad,9.33,0.0,9.33,41,382.53,Efectivo,False,2,Thursday
+2024-02-08,Ambato,Sierra,Supermaxi,Cerveza Pilsener,Bebidas,botella,7.03,0.0,7.03,61,428.83,Transferencia,False,2,Thursday
+2024-02-08,Cuenca,Sierra,Supermaxi,Leche UHT,Lacteos,litro,9.24,0.1,8.32,70,582.4,Tarjeta credito,False,2,Thursday
+2024-02-08,Portoviejo,Costa,TUTI,Queso fresco,Lacteos,libra,7.14,0.0,7.14,22,157.08,Efectivo,False,2,Thursday
+2024-02-08,Quito,Sierra,TUTI,Atun enlatado,Enlatados,unidad,7.81,0.1,7.03,65,456.95,Transferencia,False,2,Thursday
+2024-02-08,Manta,Costa,Supermaxi,Pan de molde,Panaderia,unidad,2.64,0.0,2.64,24,63.36,Transferencia,False,2,Thursday
+2024-02-08,Machala,Costa,TUTI,Detergente liquido,Limpieza,litro,1.57,0.1,1.41,49,69.09,Transferencia,False,2,Thursday
+2024-02-08,Portoviejo,Costa,TUTI,Cerveza Pilsener,Bebidas,botella,3.48,0.0,3.48,45,156.6,Tarjeta credito,False,2,Thursday
+2024-02-08,Machala,Costa,AKI,Cafe instantaneo,Bebidas,frasco,6.87,0.0,6.87,64,439.68,Transferencia,False,2,Thursday
+2024-02-09,Quito,Sierra,Supermaxi,Leche UHT,Lacteos,litro,3.94,0.0,3.94,58,228.52,Transferencia,False,2,Friday
+2024-02-09,Loja,Sierra,TUTI,Pan integral,Panaderia,unidad,9.13,0.1,8.22,15,123.3,Transferencia,False,2,Friday
+2024-02-09,Quito,Sierra,AKI,Jabon de lavanderia,Limpieza,unidad,0.99,0.0,0.99,39,38.61,Tarjeta credito,False,2,Friday
+2024-02-09,Manta,Costa,TIA,Cebolla blanca,Frutas/Verduras,libra,1.49,0.05,1.42,42,59.64,Transferencia,False,2,Friday
+2024-02-09,Manta,Costa,TIA,Shampoo,Cuidado personal,unidad,12.37,0.15,10.51,35,367.85,Tarjeta debito,False,2,Friday
+2024-02-09,Guayaquil,Costa,Supermaxi,Jabon de lavanderia,Limpieza,unidad,10.13,0.0,10.13,12,121.56,Tarjeta debito,False,2,Friday
+2024-02-09,Portoviejo,Costa,TIA,Tomate riñon,Frutas/Verduras,libra,1.91,0.0,1.91,51,97.41,Tarjeta debito,False,2,Friday
+2024-02-09,Cuenca,Sierra,TIA,Cerveza Pilsener,Bebidas,botella,10.0,0.0,10.0,54,540.0,Tarjeta debito,False,2,Friday
+2024-02-09,Machala,Costa,Supermaxi,Tomate riñon,Frutas/Verduras,libra,6.53,0.0,6.53,50,326.5,Tarjeta credito,False,2,Friday
+2024-02-09,Machala,Costa,AKI,Papel higienico,Limpieza,paquete,0.79,0.15,0.67,43,28.81,Tarjeta credito,False,2,Friday
+2024-02-10,Portoviejo,Costa,TIA,Azucar blanca,Endulzantes,libra,1.3,0.15,1.1,15,16.5,Tarjeta credito,False,2,Saturday
+2024-02-10,Quito,Sierra,TIA,Platano verde,Frutas/Verduras,libra,9.88,0.05,9.39,49,460.11,Transferencia,False,2,Saturday
+2024-02-10,Guayaquil,Costa,TUTI,Cerveza Pilsener,Bebidas,botella,9.04,0.0,9.04,75,678.0,Tarjeta credito,False,2,Saturday
+2024-02-10,Ambato,Sierra,TIA,Leche UHT,Lacteos,litro,12.18,0.1,10.96,56,613.76,Tarjeta debito,False,2,Saturday
+2024-02-10,Ambato,Sierra,Supermaxi,Cerveza Pilsener,Bebidas,botella,5.06,0.1,4.55,55,250.25,Tarjeta credito,False,2,Saturday
+2024-02-10,Cuenca,Sierra,TIA,Pan integral,Panaderia,unidad,7.57,0.0,7.57,27,204.39,Efectivo,False,2,Saturday
+2024-02-10,Quito,Sierra,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,8.89,0.0,8.89,19,168.91,Transferencia,False,2,Saturday
+2024-02-10,Loja,Sierra,TUTI,Azucar blanca,Endulzantes,libra,5.17,0.15,4.39,58,254.62,Tarjeta credito,False,2,Saturday
+2024-02-10,Ambato,Sierra,TUTI,Shampoo,Cuidado personal,unidad,8.04,0.1,7.24,28,202.72,Efectivo,False,2,Saturday
+2024-02-10,Loja,Sierra,AKI,Aceite de girasol,Aceites,litro,14.05,0.0,14.05,31,435.55,Tarjeta debito,False,2,Saturday
+2024-02-10,Portoviejo,Costa,Supermaxi,Cloro,Limpieza,litro,1.93,0.0,1.93,65,125.45,Tarjeta debito,False,2,Saturday
+2024-02-11,Ambato,Sierra,TIA,Shampoo,Cuidado personal,unidad,3.92,0.0,3.92,60,235.2,Efectivo,False,2,Sunday
+2024-02-11,Loja,Sierra,TUTI,Arroz superior,Granos,libra,6.97,0.05,6.62,16,105.92,Efectivo,False,2,Sunday
+2024-02-11,Quito,Sierra,AKI,Shampoo,Cuidado personal,unidad,15.73,0.0,15.73,62,975.26,Tarjeta debito,False,2,Sunday
+2024-02-11,Guayaquil,Costa,TUTI,Papel higienico,Limpieza,paquete,2.64,0.1,2.38,61,145.18,Tarjeta credito,False,2,Sunday
+2024-02-11,Guayaquil,Costa,AKI,Cebolla blanca,Frutas/Verduras,libra,2.88,0.0,2.88,73,210.24,Efectivo,False,2,Sunday
+2024-02-11,Guayaquil,Costa,TUTI,Detergente liquido,Limpieza,litro,7.94,0.1,7.15,44,314.6,Tarjeta debito,False,2,Sunday
+2024-02-11,Guayaquil,Costa,AKI,Queso fresco,Lacteos,libra,10.02,0.1,9.02,55,496.1,Efectivo,False,2,Sunday
+2024-02-11,Machala,Costa,AKI,Leche UHT,Lacteos,litro,6.19,0.0,6.19,47,290.93,Transferencia,False,2,Sunday
+2024-02-11,Machala,Costa,AKI,Yogurt natural,Lacteos,unidad,7.09,0.15,6.03,67,404.01,Efectivo,False,2,Sunday
+2024-02-11,Quito,Sierra,TUTI,Arroz superior,Granos,libra,6.48,0.05,6.16,17,104.72,Tarjeta credito,False,2,Sunday
+2024-02-11,Ambato,Sierra,TUTI,Tomate riñon,Frutas/Verduras,libra,5.44,0.0,5.44,27,146.88,Efectivo,False,2,Sunday
+2024-02-11,Cuenca,Sierra,AKI,Yogurt natural,Lacteos,unidad,3.02,0.0,3.02,80,241.6,Tarjeta credito,False,2,Sunday
+2024-02-11,Quito,Sierra,Supermaxi,Galletas de soda,Galletas,paquete,1.92,0.15,1.63,37,60.31,Efectivo,False,2,Sunday
+2024-02-11,Guayaquil,Costa,TUTI,Aguacate hass,Frutas/Verduras,unidad,14.32,0.0,14.32,66,945.12,Tarjeta debito,False,2,Sunday
+2024-02-11,Portoviejo,Costa,TIA,Papa chaucha,Frutas/Verduras,libra,0.58,0.1,0.52,22,11.44,Transferencia,False,2,Sunday
+2024-02-11,Manta,Costa,Supermaxi,Aceite de girasol,Aceites,litro,9.23,0.1,8.31,75,623.25,Transferencia,False,2,Sunday
+2024-02-12,Guayaquil,Costa,AKI,Tomate riñon,Frutas/Verduras,libra,6.83,0.1,6.15,7,43.05,Tarjeta debito,False,2,Monday
+2024-02-12,Quito,Sierra,TIA,Cebolla blanca,Frutas/Verduras,libra,5.21,0.0,5.21,18,93.78,Tarjeta credito,False,2,Monday
+2024-02-12,Machala,Costa,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,12.33,0.0,12.33,52,641.16,Efectivo,False,2,Monday
+2024-02-12,Loja,Sierra,TIA,Agua mineral,Bebidas,botella,5.57,0.0,5.57,32,178.24,Tarjeta credito,False,2,Monday
+2024-02-12,Guayaquil,Costa,TUTI,Cebolla blanca,Frutas/Verduras,libra,4.96,0.1,4.46,62,276.52,Tarjeta credito,False,2,Monday
+2024-02-12,Cuenca,Sierra,Supermaxi,Agua mineral,Bebidas,botella,4.02,0.0,4.02,31,124.62,Efectivo,False,2,Monday
+2024-02-12,Quito,Sierra,TUTI,Aceite de girasol,Aceites,litro,1.6,0.05,1.52,9,13.68,Efectivo,False,2,Monday
+2024-02-12,Ambato,Sierra,TUTI,Galletas de soda,Galletas,paquete,12.29,0.15,10.45,34,355.3,Tarjeta debito,False,2,Monday
+2024-02-12,Quito,Sierra,TUTI,Aceite de girasol,Aceites,litro,13.62,0.05,12.94,71,918.74,Transferencia,False,2,Monday
+2024-02-12,Quito,Sierra,TUTI,Jabon de lavanderia,Limpieza,unidad,6.24,0.1,5.62,13,73.06,Tarjeta credito,False,2,Monday
+2024-02-12,Manta,Costa,Supermaxi,Agua mineral,Bebidas,botella,14.95,0.1,13.46,75,1009.5,Tarjeta credito,False,2,Monday
+2024-02-12,Loja,Sierra,TUTI,Platano verde,Frutas/Verduras,libra,6.98,0.05,6.63,39,258.57,Tarjeta credito,False,2,Monday
+2024-02-12,Ambato,Sierra,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,10.32,0.15,8.77,74,648.98,Transferencia,False,2,Monday
+2024-02-12,Portoviejo,Costa,TIA,Jabon de lavanderia,Limpieza,unidad,7.32,0.1,6.59,57,375.63,Tarjeta credito,False,2,Monday
+2024-02-13,Quito,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,5.38,0.0,5.38,32,172.16,Transferencia,False,2,Tuesday
+2024-02-13,Ambato,Sierra,Supermaxi,Aguacate hass,Frutas/Verduras,unidad,12.46,0.15,10.59,29,307.11,Efectivo,False,2,Tuesday
+2024-02-13,Cuenca,Sierra,AKI,Atun enlatado,Enlatados,unidad,4.59,0.1,4.13,31,128.03,Tarjeta debito,False,2,Tuesday
+2024-02-13,Ambato,Sierra,TIA,Papel higienico,Limpieza,paquete,12.16,0.0,12.16,59,717.44,Transferencia,False,2,Tuesday
+2024-02-13,Cuenca,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,7.31,0.1,6.58,38,250.04,Transferencia,False,2,Tuesday
+2024-02-13,Portoviejo,Costa,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,7.04,0.15,5.98,74,442.52,Efectivo,False,2,Tuesday
+2024-02-13,Loja,Sierra,AKI,Platano verde,Frutas/Verduras,libra,3.57,0.0,3.57,46,164.22,Transferencia,False,2,Tuesday
+2024-02-13,Manta,Costa,TUTI,Pan integral,Panaderia,unidad,12.35,0.1,11.12,71,789.52,Tarjeta debito,False,2,Tuesday
+2024-02-13,Cuenca,Sierra,AKI,Platano verde,Frutas/Verduras,libra,3.94,0.0,3.94,65,256.1,Tarjeta credito,False,2,Tuesday
+2024-02-13,Ambato,Sierra,Supermaxi,Jabon de lavanderia,Limpieza,unidad,4.39,0.05,4.17,41,170.97,Tarjeta debito,False,2,Tuesday
+2024-02-13,Quito,Sierra,TUTI,Galletas de soda,Galletas,paquete,13.61,0.05,12.93,65,840.45,Tarjeta credito,False,2,Tuesday
+2024-02-13,Machala,Costa,TUTI,Pan integral,Panaderia,unidad,2.98,0.0,2.98,44,131.12,Transferencia,False,2,Tuesday
+2024-02-13,Machala,Costa,Supermaxi,Huevos blancos,Lacteos,docena,14.53,0.0,14.53,42,610.26,Efectivo,False,2,Tuesday
+2024-02-14,Cuenca,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,12.99,0.0,12.99,45,584.55,Transferencia,False,2,Wednesday
+2024-02-14,Manta,Costa,TIA,Tomate riñon,Frutas/Verduras,libra,10.49,0.05,9.97,26,259.22,Transferencia,False,2,Wednesday
+2024-02-14,Cuenca,Sierra,AKI,Huevos blancos,Lacteos,docena,14.05,0.15,11.94,33,394.02,Tarjeta credito,False,2,Wednesday
+2024-02-14,Cuenca,Sierra,AKI,Platano verde,Frutas/Verduras,libra,1.68,0.1,1.51,23,34.73,Tarjeta credito,False,2,Wednesday
+2024-02-14,Guayaquil,Costa,Supermaxi,Tomate riñon,Frutas/Verduras,libra,7.05,0.15,5.99,71,425.29,Tarjeta debito,False,2,Wednesday
+2024-02-14,Portoviejo,Costa,AKI,Agua mineral,Bebidas,botella,14.83,0.1,13.35,78,1041.3,Transferencia,False,2,Wednesday
+2024-02-14,Ambato,Sierra,TUTI,Yogurt natural,Lacteos,unidad,3.54,0.1,3.19,42,133.98,Tarjeta debito,False,2,Wednesday
+2024-02-14,Loja,Sierra,TIA,Yogurt natural,Lacteos,unidad,11.81,0.0,11.81,47,555.07,Transferencia,False,2,Wednesday
+2024-02-14,Loja,Sierra,TUTI,Platano verde,Frutas/Verduras,libra,7.99,0.15,6.79,50,339.5,Transferencia,False,2,Wednesday
+2024-02-14,Manta,Costa,Supermaxi,Cafe instantaneo,Bebidas,frasco,8.4,0.0,8.4,67,562.8,Tarjeta credito,False,2,Wednesday
+2024-02-14,Cuenca,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,1.11,0.1,1.0,15,15.0,Transferencia,False,2,Wednesday
+2024-02-14,Ambato,Sierra,TIA,Platano verde,Frutas/Verduras,libra,3.18,0.0,3.18,12,38.16,Efectivo,False,2,Wednesday
+2024-02-15,Manta,Costa,Supermaxi,Pasta de dientes,Cuidado personal,unidad,1.91,0.0,1.91,49,93.59,Transferencia,False,2,Thursday
+2024-02-15,Manta,Costa,TUTI,Aguacate hass,Frutas/Verduras,unidad,6.42,0.0,6.42,29,186.18,Tarjeta credito,False,2,Thursday
+2024-02-15,Manta,Costa,TIA,Yogurt natural,Lacteos,unidad,3.52,0.0,3.52,47,165.44,Efectivo,False,2,Thursday
+2024-02-15,Cuenca,Sierra,Supermaxi,Pasta de dientes,Cuidado personal,unidad,11.32,0.1,10.19,78,794.82,Transferencia,False,2,Thursday
+2024-02-15,Loja,Sierra,AKI,Papel higienico,Limpieza,paquete,13.6,0.15,11.56,21,242.76,Efectivo,False,2,Thursday
+2024-02-15,Quito,Sierra,AKI,Azucar blanca,Endulzantes,libra,15.12,0.0,15.12,65,982.8,Efectivo,False,2,Thursday
+2024-02-15,Portoviejo,Costa,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,3.13,0.15,2.66,53,140.98,Efectivo,False,2,Thursday
+2024-02-15,Ambato,Sierra,TUTI,Cloro,Limpieza,litro,4.72,0.05,4.48,5,22.4,Tarjeta debito,False,2,Thursday
+2024-02-15,Cuenca,Sierra,AKI,Shampoo,Cuidado personal,unidad,14.94,0.0,14.94,67,1000.98,Tarjeta debito,False,2,Thursday
+2024-02-15,Portoviejo,Costa,AKI,Arroz superior,Granos,libra,3.14,0.0,3.14,32,100.48,Tarjeta credito,False,2,Thursday
+2024-02-15,Portoviejo,Costa,AKI,Jabon de lavanderia,Limpieza,unidad,3.03,0.1,2.73,76,207.48,Tarjeta debito,False,2,Thursday
+2024-02-16,Loja,Sierra,TUTI,Papel higienico,Limpieza,paquete,6.58,0.0,6.58,52,342.16,Transferencia,False,2,Friday
+2024-02-16,Portoviejo,Costa,AKI,Leche UHT,Lacteos,litro,12.38,0.0,12.38,74,916.12,Transferencia,False,2,Friday
+2024-02-16,Cuenca,Sierra,Supermaxi,Papa chaucha,Frutas/Verduras,libra,2.35,0.0,2.35,44,103.4,Efectivo,False,2,Friday
+2024-02-16,Portoviejo,Costa,AKI,Azucar blanca,Endulzantes,libra,2.76,0.0,2.76,38,104.88,Tarjeta debito,False,2,Friday
+2024-02-16,Guayaquil,Costa,TIA,Gaseosa Coca-Cola,Bebidas,botella,11.06,0.0,11.06,59,652.54,Tarjeta credito,False,2,Friday
+2024-02-16,Machala,Costa,TUTI,Huevos blancos,Lacteos,docena,14.51,0.0,14.51,79,1146.29,Efectivo,False,2,Friday
+2024-02-16,Ambato,Sierra,AKI,Shampoo,Cuidado personal,unidad,13.25,0.1,11.93,23,274.39,Transferencia,False,2,Friday
+2024-02-16,Loja,Sierra,TUTI,Yogurt natural,Lacteos,unidad,3.41,0.15,2.9,74,214.6,Tarjeta credito,False,2,Friday
+2024-02-16,Guayaquil,Costa,TIA,Atun enlatado,Enlatados,unidad,15.31,0.0,15.31,61,933.91,Tarjeta credito,False,2,Friday
+2024-02-16,Ambato,Sierra,TIA,Papa chaucha,Frutas/Verduras,libra,10.19,0.0,10.19,71,723.49,Transferencia,False,2,Friday
+2024-02-16,Machala,Costa,TUTI,Yogurt natural,Lacteos,unidad,5.96,0.05,5.66,53,299.98,Efectivo,False,2,Friday
+2024-02-16,Manta,Costa,TUTI,Arroz superior,Granos,libra,12.12,0.0,12.12,63,763.56,Efectivo,False,2,Friday
+2024-02-16,Cuenca,Sierra,AKI,Pan integral,Panaderia,unidad,2.87,0.1,2.58,39,100.62,Transferencia,False,2,Friday
+2024-02-16,Loja,Sierra,AKI,Atun enlatado,Enlatados,unidad,7.25,0.0,7.25,10,72.5,Tarjeta credito,False,2,Friday
+2024-02-16,Loja,Sierra,TIA,Azucar blanca,Endulzantes,libra,8.77,0.0,8.77,29,254.33,Tarjeta credito,False,2,Friday
+2024-02-16,Guayaquil,Costa,Supermaxi,Arroz superior,Granos,libra,2.64,0.0,2.64,38,100.32,Transferencia,False,2,Friday
+2024-02-16,Machala,Costa,Supermaxi,Shampoo,Cuidado personal,unidad,1.3,0.0,1.3,16,20.8,Tarjeta credito,False,2,Friday
+2024-02-16,Guayaquil,Costa,AKI,Huevos blancos,Lacteos,docena,6.37,0.0,6.37,58,369.46,Tarjeta debito,False,2,Friday
+2024-02-17,Loja,Sierra,TUTI,Cebolla blanca,Frutas/Verduras,libra,11.65,0.0,11.65,58,675.7,Transferencia,False,2,Saturday
+2024-02-17,Quito,Sierra,AKI,Cafe instantaneo,Bebidas,frasco,9.28,0.15,7.89,58,457.62,Efectivo,False,2,Saturday
+2024-02-17,Quito,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,6.77,0.0,6.77,59,399.43,Transferencia,False,2,Saturday
+2024-02-17,Cuenca,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,1.26,0.1,1.13,66,74.58,Efectivo,False,2,Saturday
+2024-02-17,Portoviejo,Costa,TUTI,Pan integral,Panaderia,unidad,7.78,0.15,6.61,65,429.65,Tarjeta debito,False,2,Saturday
+2024-02-17,Quito,Sierra,AKI,Detergente liquido,Limpieza,litro,11.57,0.05,10.99,40,439.6,Transferencia,False,2,Saturday
+2024-02-17,Machala,Costa,Supermaxi,Queso fresco,Lacteos,libra,13.61,0.0,13.61,29,394.69,Transferencia,False,2,Saturday
+2024-02-17,Machala,Costa,Supermaxi,Aceite de girasol,Aceites,litro,7.05,0.0,7.05,12,84.6,Tarjeta credito,False,2,Saturday
+2024-02-17,Quito,Sierra,AKI,Pan integral,Panaderia,unidad,15.86,0.05,15.07,23,346.61,Transferencia,False,2,Saturday
+2024-02-17,Portoviejo,Costa,TUTI,Detergente liquido,Limpieza,litro,12.9,0.0,12.9,17,219.3,Tarjeta credito,False,2,Saturday
+2024-02-17,Ambato,Sierra,TUTI,Azucar blanca,Endulzantes,libra,3.37,0.05,3.2,56,179.2,Efectivo,False,2,Saturday
+2024-02-17,Loja,Sierra,TIA,Cerveza Pilsener,Bebidas,botella,1.43,0.05,1.36,33,44.88,Efectivo,False,2,Saturday
+2024-02-18,Cuenca,Sierra,TIA,Cloro,Limpieza,litro,5.82,0.15,4.95,9,44.55,Tarjeta credito,False,2,Sunday
+2024-02-18,Ambato,Sierra,AKI,Pan de molde,Panaderia,unidad,4.68,0.0,4.68,68,318.24,Tarjeta debito,False,2,Sunday
+2024-02-18,Portoviejo,Costa,Supermaxi,Platano verde,Frutas/Verduras,libra,3.43,0.0,3.43,75,257.25,Transferencia,False,2,Sunday
+2024-02-18,Loja,Sierra,Supermaxi,Jabon de lavanderia,Limpieza,unidad,4.12,0.0,4.12,54,222.48,Tarjeta debito,False,2,Sunday
+2024-02-18,Loja,Sierra,TIA,Azucar blanca,Endulzantes,libra,6.06,0.0,6.06,45,272.7,Transferencia,False,2,Sunday
+2024-02-18,Guayaquil,Costa,Supermaxi,Azucar blanca,Endulzantes,libra,11.16,0.0,11.16,27,301.32,Tarjeta credito,False,2,Sunday
+2024-02-18,Quito,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,12.22,0.0,12.22,32,391.04,Transferencia,False,2,Sunday
+2024-02-18,Machala,Costa,TIA,Tomate riñon,Frutas/Verduras,libra,7.07,0.15,6.01,75,450.75,Transferencia,False,2,Sunday
+2024-02-18,Guayaquil,Costa,TUTI,Queso fresco,Lacteos,libra,12.09,0.0,12.09,30,362.7,Tarjeta debito,False,2,Sunday
+2024-02-18,Loja,Sierra,TUTI,Azucar blanca,Endulzantes,libra,14.11,0.05,13.4,66,884.4,Tarjeta credito,False,2,Sunday
+2024-02-18,Loja,Sierra,TIA,Cloro,Limpieza,litro,4.69,0.05,4.46,62,276.52,Tarjeta credito,False,2,Sunday
+2024-02-18,Ambato,Sierra,Supermaxi,Papel higienico,Limpieza,paquete,13.59,0.0,13.59,26,353.34,Efectivo,False,2,Sunday
+2024-02-18,Ambato,Sierra,TIA,Queso fresco,Lacteos,libra,10.4,0.0,10.4,46,478.4,Efectivo,False,2,Sunday
+2024-02-18,Machala,Costa,AKI,Papa chaucha,Frutas/Verduras,libra,2.04,0.15,1.73,74,128.02,Transferencia,False,2,Sunday
+2024-02-18,Loja,Sierra,TIA,Galletas de soda,Galletas,paquete,5.11,0.1,4.6,65,299.0,Transferencia,False,2,Sunday
+2024-02-18,Guayaquil,Costa,Supermaxi,Aguacate hass,Frutas/Verduras,unidad,3.05,0.0,3.05,37,112.85,Efectivo,False,2,Sunday
+2024-02-19,Quito,Sierra,Supermaxi,Jabon de lavanderia,Limpieza,unidad,8.4,0.0,8.4,35,294.0,Efectivo,False,2,Monday
+2024-02-19,Guayaquil,Costa,AKI,Arroz superior,Granos,libra,9.22,0.0,9.22,46,424.12,Efectivo,False,2,Monday
+2024-02-19,Portoviejo,Costa,TIA,Papa chaucha,Frutas/Verduras,libra,11.68,0.05,11.1,14,155.4,Tarjeta credito,False,2,Monday
+2024-02-19,Portoviejo,Costa,TUTI,Detergente liquido,Limpieza,litro,5.78,0.15,4.91,41,201.31,Transferencia,False,2,Monday
+2024-02-19,Guayaquil,Costa,TUTI,Detergente liquido,Limpieza,litro,12.17,0.05,11.56,76,878.56,Tarjeta debito,False,2,Monday
+2024-02-19,Machala,Costa,TUTI,Detergente liquido,Limpieza,litro,3.06,0.0,3.06,10,30.6,Tarjeta debito,False,2,Monday
+2024-02-19,Manta,Costa,Supermaxi,Shampoo,Cuidado personal,unidad,2.4,0.15,2.04,42,85.68,Transferencia,False,2,Monday
+2024-02-19,Cuenca,Sierra,Supermaxi,Leche UHT,Lacteos,litro,11.42,0.1,10.28,57,585.96,Tarjeta debito,False,2,Monday
+2024-02-19,Cuenca,Sierra,Supermaxi,Platano verde,Frutas/Verduras,libra,10.82,0.0,10.82,24,259.68,Tarjeta credito,False,2,Monday
+2024-02-19,Portoviejo,Costa,Supermaxi,Agua mineral,Bebidas,botella,1.4,0.15,1.19,58,69.02,Efectivo,False,2,Monday
+2024-02-20,Machala,Costa,TIA,Platano verde,Frutas/Verduras,libra,3.78,0.15,3.21,79,253.59,Transferencia,False,2,Tuesday
+2024-02-20,Loja,Sierra,TIA,Azucar blanca,Endulzantes,libra,3.25,0.15,2.76,61,168.36,Tarjeta credito,False,2,Tuesday
+2024-02-20,Loja,Sierra,AKI,Aceite de girasol,Aceites,litro,10.24,0.0,10.24,16,163.84,Tarjeta debito,False,2,Tuesday
+2024-02-20,Cuenca,Sierra,Supermaxi,Platano verde,Frutas/Verduras,libra,1.51,0.1,1.36,30,40.8,Tarjeta debito,False,2,Tuesday
+2024-02-20,Machala,Costa,AKI,Galletas de soda,Galletas,paquete,14.44,0.1,13.0,62,806.0,Efectivo,False,2,Tuesday
+2024-02-20,Guayaquil,Costa,Supermaxi,Pan de molde,Panaderia,unidad,14.86,0.05,14.12,31,437.72,Tarjeta debito,False,2,Tuesday
+2024-02-20,Portoviejo,Costa,AKI,Aguacate hass,Frutas/Verduras,unidad,8.52,0.0,8.52,51,434.52,Tarjeta credito,False,2,Tuesday
+2024-02-20,Portoviejo,Costa,TUTI,Shampoo,Cuidado personal,unidad,7.41,0.05,7.04,15,105.6,Efectivo,False,2,Tuesday
+2024-02-20,Portoviejo,Costa,TUTI,Pan integral,Panaderia,unidad,5.23,0.0,5.23,40,209.2,Tarjeta credito,False,2,Tuesday
+2024-02-20,Quito,Sierra,AKI,Gaseosa Coca-Cola,Bebidas,botella,9.56,0.0,9.56,53,506.68,Tarjeta debito,False,2,Tuesday
+2024-02-20,Quito,Sierra,TUTI,Cebolla blanca,Frutas/Verduras,libra,7.3,0.1,6.57,80,525.6,Tarjeta credito,False,2,Tuesday
+2024-02-21,Machala,Costa,AKI,Atun enlatado,Enlatados,unidad,10.17,0.05,9.66,46,444.36,Tarjeta credito,False,2,Wednesday
+2024-02-21,Manta,Costa,Supermaxi,Huevos blancos,Lacteos,docena,14.4,0.0,14.4,34,489.6,Tarjeta debito,False,2,Wednesday
+2024-02-21,Portoviejo,Costa,Supermaxi,Pasta de dientes,Cuidado personal,unidad,1.04,0.05,0.99,40,39.6,Tarjeta debito,False,2,Wednesday
+2024-02-21,Quito,Sierra,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,7.8,0.15,6.63,22,145.86,Tarjeta debito,False,2,Wednesday
+2024-02-21,Guayaquil,Costa,TUTI,Cafe instantaneo,Bebidas,frasco,10.16,0.0,10.16,59,599.44,Transferencia,False,2,Wednesday
+2024-02-21,Cuenca,Sierra,TIA,Azucar blanca,Endulzantes,libra,5.01,0.15,4.26,69,293.94,Tarjeta debito,False,2,Wednesday
+2024-02-21,Quito,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,4.43,0.0,4.43,16,70.88,Tarjeta credito,False,2,Wednesday
+2024-02-21,Portoviejo,Costa,AKI,Arroz superior,Granos,libra,4.26,0.1,3.83,58,222.14,Transferencia,False,2,Wednesday
+2024-02-21,Quito,Sierra,TUTI,Tomate riñon,Frutas/Verduras,libra,13.41,0.0,13.41,45,603.45,Tarjeta credito,False,2,Wednesday
+2024-02-21,Manta,Costa,TIA,Pan integral,Panaderia,unidad,8.95,0.15,7.61,70,532.7,Tarjeta debito,False,2,Wednesday
+2024-02-21,Machala,Costa,Supermaxi,Aceite de girasol,Aceites,litro,5.62,0.05,5.34,55,293.7,Tarjeta debito,False,2,Wednesday
+2024-02-22,Cuenca,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,11.6,0.0,11.6,57,661.2,Tarjeta credito,False,2,Thursday
+2024-02-22,Ambato,Sierra,Supermaxi,Pasta de dientes,Cuidado personal,unidad,7.05,0.15,5.99,34,203.66,Tarjeta credito,False,2,Thursday
+2024-02-22,Loja,Sierra,TUTI,Galletas de soda,Galletas,paquete,2.5,0.0,2.5,59,147.5,Transferencia,False,2,Thursday
+2024-02-22,Cuenca,Sierra,Supermaxi,Shampoo,Cuidado personal,unidad,13.85,0.0,13.85,19,263.15,Transferencia,False,2,Thursday
+2024-02-22,Loja,Sierra,TUTI,Arroz superior,Granos,libra,10.47,0.0,10.47,45,471.15,Tarjeta credito,False,2,Thursday
+2024-02-22,Ambato,Sierra,TIA,Pan de molde,Panaderia,unidad,5.63,0.0,5.63,76,427.88,Tarjeta debito,False,2,Thursday
+2024-02-22,Portoviejo,Costa,AKI,Pan de molde,Panaderia,unidad,12.55,0.0,12.55,13,163.15,Transferencia,False,2,Thursday
+2024-02-22,Cuenca,Sierra,Supermaxi,Huevos blancos,Lacteos,docena,0.86,0.0,0.86,47,40.42,Tarjeta debito,False,2,Thursday
+2024-02-22,Guayaquil,Costa,AKI,Galletas de soda,Galletas,paquete,14.12,0.0,14.12,49,691.88,Tarjeta credito,False,2,Thursday
+2024-02-22,Guayaquil,Costa,AKI,Pasta de dientes,Cuidado personal,unidad,8.88,0.05,8.44,56,472.64,Tarjeta debito,False,2,Thursday
+2024-02-23,Quito,Sierra,TUTI,Cerveza Pilsener,Bebidas,botella,11.75,0.0,11.75,74,869.5,Tarjeta debito,False,2,Friday
+2024-02-23,Cuenca,Sierra,TIA,Queso fresco,Lacteos,libra,1.23,0.15,1.05,54,56.7,Tarjeta debito,False,2,Friday
+2024-02-23,Guayaquil,Costa,TIA,Platano verde,Frutas/Verduras,libra,1.16,0.0,1.16,61,70.76,Tarjeta debito,False,2,Friday
+2024-02-23,Ambato,Sierra,AKI,Pan de molde,Panaderia,unidad,11.04,0.0,11.04,29,320.16,Tarjeta debito,False,2,Friday
+2024-02-23,Portoviejo,Costa,AKI,Leche UHT,Lacteos,litro,7.88,0.0,7.88,39,307.32,Transferencia,False,2,Friday
+2024-02-23,Machala,Costa,TIA,Cafe instantaneo,Bebidas,frasco,13.93,0.05,13.23,54,714.42,Tarjeta credito,False,2,Friday
+2024-02-23,Loja,Sierra,TIA,Gaseosa Coca-Cola,Bebidas,botella,0.6,0.05,0.57,39,22.23,Tarjeta debito,False,2,Friday
+2024-02-23,Loja,Sierra,TUTI,Queso fresco,Lacteos,libra,10.74,0.0,10.74,13,139.62,Transferencia,False,2,Friday
+2024-02-23,Ambato,Sierra,TUTI,Jabon de lavanderia,Limpieza,unidad,13.75,0.0,13.75,5,68.75,Efectivo,False,2,Friday
+2024-02-23,Guayaquil,Costa,TUTI,Gaseosa Coca-Cola,Bebidas,botella,0.84,0.0,0.84,45,37.8,Tarjeta debito,False,2,Friday
+2024-02-23,Cuenca,Sierra,Supermaxi,Agua mineral,Bebidas,botella,7.08,0.0,7.08,74,523.92,Tarjeta debito,False,2,Friday
+2024-02-23,Cuenca,Sierra,Supermaxi,Tomate riñon,Frutas/Verduras,libra,12.98,0.05,12.33,77,949.41,Tarjeta credito,False,2,Friday
+2024-02-23,Ambato,Sierra,AKI,Aceite de girasol,Aceites,litro,3.74,0.0,3.74,44,164.56,Tarjeta credito,False,2,Friday
+2024-02-24,Portoviejo,Costa,Supermaxi,Jabon de lavanderia,Limpieza,unidad,5.65,0.05,5.37,28,150.36,Efectivo,False,2,Saturday
+2024-02-24,Machala,Costa,TUTI,Pasta de dientes,Cuidado personal,unidad,4.16,0.0,4.16,24,99.84,Transferencia,False,2,Saturday
+2024-02-24,Loja,Sierra,AKI,Leche UHT,Lacteos,litro,4.29,0.05,4.08,73,297.84,Tarjeta credito,False,2,Saturday
+2024-02-24,Machala,Costa,Supermaxi,Cafe instantaneo,Bebidas,frasco,7.54,0.0,7.54,60,452.4,Efectivo,False,2,Saturday
+2024-02-24,Loja,Sierra,Supermaxi,Detergente liquido,Limpieza,litro,11.08,0.1,9.97,45,448.65,Tarjeta credito,False,2,Saturday
+2024-02-24,Machala,Costa,TUTI,Tomate riñon,Frutas/Verduras,libra,2.74,0.0,2.74,56,153.44,Tarjeta credito,False,2,Saturday
+2024-02-24,Quito,Sierra,TIA,Agua mineral,Bebidas,botella,3.84,0.0,3.84,32,122.88,Efectivo,False,2,Saturday
+2024-02-24,Machala,Costa,TIA,Gaseosa Coca-Cola,Bebidas,botella,11.5,0.0,11.5,25,287.5,Tarjeta credito,False,2,Saturday
+2024-02-25,Machala,Costa,TIA,Cloro,Limpieza,litro,11.04,0.05,10.49,15,157.35,Tarjeta debito,False,2,Sunday
+2024-02-25,Portoviejo,Costa,Supermaxi,Cloro,Limpieza,litro,1.67,0.05,1.59,10,15.9,Tarjeta credito,False,2,Sunday
+2024-02-25,Machala,Costa,Supermaxi,Queso fresco,Lacteos,libra,6.13,0.0,6.13,56,343.28,Tarjeta credito,False,2,Sunday
+2024-02-25,Guayaquil,Costa,TIA,Arroz superior,Granos,libra,2.79,0.0,2.79,67,186.93,Tarjeta debito,False,2,Sunday
+2024-02-25,Portoviejo,Costa,TIA,Cerveza Pilsener,Bebidas,botella,6.75,0.0,6.75,26,175.5,Tarjeta debito,False,2,Sunday
+2024-02-25,Portoviejo,Costa,AKI,Shampoo,Cuidado personal,unidad,14.09,0.05,13.39,73,977.47,Efectivo,False,2,Sunday
+2024-02-25,Loja,Sierra,TIA,Cebolla blanca,Frutas/Verduras,libra,5.34,0.15,4.54,18,81.72,Transferencia,False,2,Sunday
+2024-02-25,Quito,Sierra,TIA,Shampoo,Cuidado personal,unidad,14.91,0.0,14.91,50,745.5,Tarjeta credito,False,2,Sunday
+2024-02-25,Quito,Sierra,AKI,Galletas de soda,Galletas,paquete,4.82,0.1,4.34,52,225.68,Transferencia,False,2,Sunday
+2024-02-25,Ambato,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,4.01,0.1,3.61,39,140.79,Tarjeta credito,False,2,Sunday
+2024-02-25,Ambato,Sierra,TUTI,Cafe instantaneo,Bebidas,frasco,1.12,0.15,0.95,15,14.25,Tarjeta debito,False,2,Sunday
+2024-02-25,Ambato,Sierra,AKI,Agua mineral,Bebidas,botella,1.55,0.0,1.55,10,15.5,Efectivo,False,2,Sunday
+2024-02-25,Portoviejo,Costa,Supermaxi,Cafe instantaneo,Bebidas,frasco,3.26,0.0,3.26,17,55.42,Tarjeta credito,False,2,Sunday
+2024-02-25,Manta,Costa,Supermaxi,Tomate riñon,Frutas/Verduras,libra,13.26,0.0,13.26,26,344.76,Efectivo,False,2,Sunday
+2024-02-25,Ambato,Sierra,AKI,Aceite de girasol,Aceites,litro,14.96,0.15,12.72,16,203.52,Efectivo,False,2,Sunday
+2024-02-25,Manta,Costa,TUTI,Papel higienico,Limpieza,paquete,9.42,0.0,9.42,51,480.42,Tarjeta debito,False,2,Sunday
+2024-02-26,Guayaquil,Costa,TUTI,Leche UHT,Lacteos,litro,3.89,0.0,3.89,40,155.6,Transferencia,False,2,Monday
+2024-02-26,Ambato,Sierra,AKI,Papel higienico,Limpieza,paquete,14.73,0.0,14.73,49,721.77,Tarjeta debito,False,2,Monday
+2024-02-26,Ambato,Sierra,AKI,Galletas de soda,Galletas,paquete,3.55,0.15,3.02,25,75.5,Tarjeta credito,False,2,Monday
+2024-02-26,Machala,Costa,Supermaxi,Huevos blancos,Lacteos,docena,4.12,0.0,4.12,14,57.68,Efectivo,False,2,Monday
+2024-02-26,Machala,Costa,Supermaxi,Queso fresco,Lacteos,libra,9.59,0.1,8.63,40,345.2,Efectivo,False,2,Monday
+2024-02-26,Manta,Costa,TIA,Atun enlatado,Enlatados,unidad,11.78,0.15,10.01,16,160.16,Efectivo,False,2,Monday
+2024-02-26,Manta,Costa,TUTI,Papa chaucha,Frutas/Verduras,libra,2.05,0.15,1.74,30,52.2,Transferencia,False,2,Monday
+2024-02-26,Cuenca,Sierra,TIA,Leche UHT,Lacteos,litro,10.27,0.0,10.27,39,400.53,Transferencia,False,2,Monday
+2024-02-26,Ambato,Sierra,TUTI,Agua mineral,Bebidas,botella,2.89,0.1,2.6,71,184.6,Efectivo,False,2,Monday
+2024-02-27,Loja,Sierra,TUTI,Pan integral,Panaderia,unidad,10.5,0.1,9.45,49,463.05,Efectivo,False,2,Tuesday
+2024-02-27,Portoviejo,Costa,AKI,Huevos blancos,Lacteos,docena,2.53,0.15,2.15,45,96.75,Efectivo,False,2,Tuesday
+2024-02-27,Guayaquil,Costa,TUTI,Yogurt natural,Lacteos,unidad,14.79,0.15,12.57,24,301.68,Tarjeta credito,False,2,Tuesday
+2024-02-27,Manta,Costa,TUTI,Jabon de lavanderia,Limpieza,unidad,14.56,0.05,13.83,41,567.03,Tarjeta debito,False,2,Tuesday
+2024-02-27,Loja,Sierra,TIA,Leche UHT,Lacteos,litro,14.22,0.0,14.22,33,469.26,Tarjeta credito,False,2,Tuesday
+2024-02-27,Manta,Costa,AKI,Cebolla blanca,Frutas/Verduras,libra,9.24,0.0,9.24,67,619.08,Efectivo,False,2,Tuesday
+2024-02-27,Portoviejo,Costa,TUTI,Cebolla blanca,Frutas/Verduras,libra,10.35,0.0,10.35,65,672.75,Efectivo,False,2,Tuesday
+2024-02-27,Loja,Sierra,Supermaxi,Pasta de dientes,Cuidado personal,unidad,0.92,0.0,0.92,30,27.6,Transferencia,False,2,Tuesday
+2024-02-27,Loja,Sierra,AKI,Cebolla blanca,Frutas/Verduras,libra,6.85,0.0,6.85,71,486.35,Efectivo,False,2,Tuesday
+2024-02-27,Quito,Sierra,AKI,Gaseosa Coca-Cola,Bebidas,botella,15.37,0.15,13.06,32,417.92,Transferencia,False,2,Tuesday
+2024-02-27,Guayaquil,Costa,TIA,Aguacate hass,Frutas/Verduras,unidad,3.9,0.15,3.31,67,221.77,Tarjeta debito,False,2,Tuesday
+2024-02-27,Ambato,Sierra,AKI,Atun enlatado,Enlatados,unidad,13.18,0.0,13.18,9,118.62,Tarjeta credito,False,2,Tuesday
+2024-02-27,Cuenca,Sierra,Supermaxi,Gaseosa Coca-Cola,Bebidas,botella,14.57,0.0,14.57,47,684.79,Tarjeta debito,False,2,Tuesday
+2024-02-27,Loja,Sierra,Supermaxi,Pasta de dientes,Cuidado personal,unidad,2.2,0.0,2.2,49,107.8,Transferencia,False,2,Tuesday
+2024-02-27,Loja,Sierra,Supermaxi,Detergente liquido,Limpieza,litro,13.51,0.15,11.48,65,746.2,Tarjeta credito,False,2,Tuesday
+2024-02-27,Cuenca,Sierra,TIA,Leche UHT,Lacteos,litro,6.58,0.1,5.92,44,260.48,Tarjeta credito,False,2,Tuesday
+2024-02-27,Cuenca,Sierra,Supermaxi,Pan integral,Panaderia,unidad,11.99,0.15,10.19,45,458.55,Transferencia,False,2,Tuesday
+2024-02-27,Portoviejo,Costa,TUTI,Jabon de lavanderia,Limpieza,unidad,10.51,0.0,10.51,67,704.17,Efectivo,False,2,Tuesday
+2024-02-27,Guayaquil,Costa,TUTI,Tomate riñon,Frutas/Verduras,libra,3.19,0.0,3.19,73,232.87,Tarjeta debito,False,2,Tuesday
+2024-02-27,Machala,Costa,AKI,Pan integral,Panaderia,unidad,9.01,0.0,9.01,63,567.63,Tarjeta credito,False,2,Tuesday
+2024-02-27,Guayaquil,Costa,Supermaxi,Queso fresco,Lacteos,libra,7.5,0.15,6.38,78,497.64,Efectivo,False,2,Tuesday
+2024-02-27,Loja,Sierra,Supermaxi,Aceite de girasol,Aceites,litro,3.1,0.0,3.1,80,248.0,Tarjeta credito,False,2,Tuesday
+2024-02-28,Guayaquil,Costa,TIA,Aceite de girasol,Aceites,litro,14.71,0.0,14.71,34,500.14,Tarjeta credito,False,2,Wednesday
+2024-02-28,Loja,Sierra,TIA,Cafe instantaneo,Bebidas,frasco,5.91,0.1,5.32,56,297.92,Tarjeta debito,False,2,Wednesday
+2024-02-28,Guayaquil,Costa,Supermaxi,Arroz superior,Granos,libra,13.55,0.05,12.87,66,849.42,Tarjeta credito,False,2,Wednesday
+2024-02-28,Machala,Costa,TUTI,Shampoo,Cuidado personal,unidad,11.0,0.0,11.0,48,528.0,Efectivo,False,2,Wednesday
+2024-02-28,Loja,Sierra,TIA,Cafe instantaneo,Bebidas,frasco,4.33,0.1,3.9,20,78.0,Tarjeta credito,False,2,Wednesday
+2024-02-28,Loja,Sierra,Supermaxi,Detergente liquido,Limpieza,litro,12.44,0.0,12.44,36,447.84,Tarjeta credito,False,2,Wednesday
+2024-02-28,Cuenca,Sierra,Supermaxi,Shampoo,Cuidado personal,unidad,14.66,0.1,13.19,71,936.49,Tarjeta credito,False,2,Wednesday
+2024-02-28,Manta,Costa,TUTI,Pan de molde,Panaderia,unidad,10.0,0.0,10.0,55,550.0,Tarjeta debito,False,2,Wednesday
+2024-02-28,Guayaquil,Costa,TIA,Pan integral,Panaderia,unidad,15.05,0.0,15.05,61,918.05,Efectivo,False,2,Wednesday
+2024-02-28,Loja,Sierra,Supermaxi,Papel higienico,Limpieza,paquete,7.92,0.0,7.92,23,182.16,Efectivo,False,2,Wednesday
+2024-02-28,Quito,Sierra,TIA,Jabon de lavanderia,Limpieza,unidad,12.63,0.0,12.63,62,783.06,Tarjeta debito,False,2,Wednesday
+2024-02-28,Guayaquil,Costa,TUTI,Pan de molde,Panaderia,unidad,2.68,0.0,2.68,19,50.92,Transferencia,False,2,Wednesday
+2024-02-29,Manta,Costa,AKI,Azucar blanca,Endulzantes,libra,12.3,0.1,11.07,27,298.89,Transferencia,False,2,Thursday
+2024-02-29,Loja,Sierra,Supermaxi,Cloro,Limpieza,litro,8.68,0.1,7.81,76,593.56,Tarjeta credito,False,2,Thursday
+2024-02-29,Guayaquil,Costa,Supermaxi,Galletas de soda,Galletas,paquete,3.97,0.05,3.77,71,267.67,Efectivo,False,2,Thursday
+2024-02-29,Machala,Costa,TUTI,Huevos blancos,Lacteos,docena,7.8,0.0,7.8,48,374.4,Tarjeta debito,False,2,Thursday
+2024-02-29,Loja,Sierra,TIA,Arroz superior,Granos,libra,3.76,0.1,3.38,19,64.22,Efectivo,False,2,Thursday
+2024-02-29,Guayaquil,Costa,Supermaxi,Arroz superior,Granos,libra,2.31,0.0,2.31,66,152.46,Tarjeta debito,False,2,Thursday
+2024-02-29,Quito,Sierra,TUTI,Pan integral,Panaderia,unidad,7.42,0.0,7.42,66,489.72,Tarjeta debito,False,2,Thursday
+2024-02-29,Guayaquil,Costa,TUTI,Leche UHT,Lacteos,litro,2.19,0.0,2.19,62,135.78,Tarjeta credito,False,2,Thursday
+2024-02-29,Ambato,Sierra,TUTI,Platano verde,Frutas/Verduras,libra,6.96,0.0,6.96,55,382.8,Tarjeta debito,False,2,Thursday
+2024-02-29,Quito,Sierra,TIA,Gaseosa Coca-Cola,Bebidas,botella,10.61,0.0,10.61,22,233.42,Tarjeta debito,False,2,Thursday
+2024-02-29,Guayaquil,Costa,AKI,Queso fresco,Lacteos,libra,14.35,0.0,14.35,36,516.6,Transferencia,False,2,Thursday
+2024-03-01,Machala,Costa,Supermaxi,Pan de molde,Panaderia,unidad,7.94,0.1,7.15,6,42.9,Tarjeta debito,False,3,Friday
+2024-03-01,Cuenca,Sierra,TIA,Jabon de lavanderia,Limpieza,unidad,2.58,0.0,2.58,43,110.94,Tarjeta credito,False,3,Friday
+2024-03-01,Cuenca,Sierra,TIA,Pan de molde,Panaderia,unidad,3.83,0.0,3.83,9,34.47,Tarjeta credito,False,3,Friday
+2024-03-01,Quito,Sierra,TIA,Azucar blanca,Endulzantes,libra,2.69,0.0,2.69,47,126.43,Transferencia,False,3,Friday
+2024-03-01,Loja,Sierra,Supermaxi,Detergente liquido,Limpieza,litro,12.42,0.05,11.8,8,94.4,Tarjeta debito,False,3,Friday
+2024-03-01,Ambato,Sierra,TUTI,Arroz superior,Granos,libra,9.75,0.0,9.75,15,146.25,Efectivo,False,3,Friday
+2024-03-01,Manta,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,8.7,0.0,8.7,38,330.6,Efectivo,False,3,Friday
+2024-03-01,Ambato,Sierra,Supermaxi,Galletas de soda,Galletas,paquete,10.41,0.0,10.41,54,562.14,Tarjeta credito,False,3,Friday
+2024-03-01,Manta,Costa,TIA,Pan de molde,Panaderia,unidad,1.23,0.05,1.17,68,79.56,Tarjeta credito,False,3,Friday
+2024-03-01,Portoviejo,Costa,TIA,Cafe instantaneo,Bebidas,frasco,7.11,0.0,7.11,64,455.04,Tarjeta debito,False,3,Friday
+2024-03-01,Cuenca,Sierra,TIA,Pan integral,Panaderia,unidad,3.62,0.0,3.62,37,133.94,Efectivo,False,3,Friday
+2024-03-01,Ambato,Sierra,Supermaxi,Papa chaucha,Frutas/Verduras,libra,6.96,0.05,6.61,54,356.94,Tarjeta credito,False,3,Friday
+2024-03-01,Loja,Sierra,Supermaxi,Queso fresco,Lacteos,libra,3.34,0.0,3.34,24,80.16,Efectivo,False,3,Friday
+2024-03-02,Guayaquil,Costa,Supermaxi,Tomate riñon,Frutas/Verduras,libra,9.81,0.1,8.83,36,317.88,Tarjeta credito,False,3,Saturday
+2024-03-02,Portoviejo,Costa,AKI,Platano verde,Frutas/Verduras,libra,3.05,0.0,3.05,54,164.7,Efectivo,False,3,Saturday
+2024-03-02,Guayaquil,Costa,TIA,Detergente liquido,Limpieza,litro,13.36,0.0,13.36,7,93.52,Tarjeta credito,False,3,Saturday
+2024-03-02,Loja,Sierra,AKI,Papel higienico,Limpieza,paquete,8.42,0.0,8.42,17,143.14,Tarjeta debito,False,3,Saturday
+2024-03-02,Manta,Costa,TIA,Azucar blanca,Endulzantes,libra,6.7,0.0,6.7,42,281.4,Tarjeta debito,False,3,Saturday
+2024-03-02,Manta,Costa,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,10.68,0.0,10.68,71,758.28,Tarjeta credito,False,3,Saturday
+2024-03-02,Loja,Sierra,TUTI,Platano verde,Frutas/Verduras,libra,6.49,0.0,6.49,76,493.24,Tarjeta debito,False,3,Saturday
+2024-03-02,Guayaquil,Costa,AKI,Cloro,Limpieza,litro,7.87,0.0,7.87,15,118.05,Tarjeta credito,False,3,Saturday
+2024-03-02,Portoviejo,Costa,TIA,Cebolla blanca,Frutas/Verduras,libra,9.43,0.0,9.43,67,631.81,Tarjeta credito,False,3,Saturday
+2024-03-02,Quito,Sierra,Supermaxi,Arroz superior,Granos,libra,2.37,0.1,2.13,26,55.38,Transferencia,False,3,Saturday
+2024-03-03,Guayaquil,Costa,TIA,Queso fresco,Lacteos,libra,15.11,0.0,15.11,31,468.41,Efectivo,False,3,Sunday
+2024-03-03,Cuenca,Sierra,TUTI,Huevos blancos,Lacteos,docena,1.75,0.05,1.66,71,117.86,Tarjeta debito,False,3,Sunday
+2024-03-03,Cuenca,Sierra,TUTI,Pan integral,Panaderia,unidad,7.47,0.1,6.72,30,201.6,Transferencia,False,3,Sunday
+2024-03-03,Ambato,Sierra,AKI,Cebolla blanca,Frutas/Verduras,libra,11.68,0.0,11.68,31,362.08,Tarjeta credito,False,3,Sunday
+2024-03-03,Portoviejo,Costa,AKI,Platano verde,Frutas/Verduras,libra,5.97,0.0,5.97,76,453.72,Tarjeta debito,False,3,Sunday
+2024-03-03,Quito,Sierra,TUTI,Leche UHT,Lacteos,litro,8.65,0.0,8.65,52,449.8,Transferencia,False,3,Sunday
+2024-03-03,Portoviejo,Costa,Supermaxi,Huevos blancos,Lacteos,docena,13.11,0.0,13.11,14,183.54,Tarjeta credito,False,3,Sunday
+2024-03-03,Ambato,Sierra,Supermaxi,Jabon de lavanderia,Limpieza,unidad,3.68,0.0,3.68,60,220.8,Efectivo,False,3,Sunday
+2024-03-03,Guayaquil,Costa,TUTI,Jabon de lavanderia,Limpieza,unidad,7.46,0.15,6.34,57,361.38,Tarjeta credito,False,3,Sunday
+2024-03-03,Portoviejo,Costa,Supermaxi,Shampoo,Cuidado personal,unidad,10.8,0.0,10.8,61,658.8,Tarjeta debito,False,3,Sunday
+2024-03-03,Loja,Sierra,TIA,Pan integral,Panaderia,unidad,9.64,0.1,8.68,50,434.0,Efectivo,False,3,Sunday
+2024-03-03,Loja,Sierra,TIA,Galletas de soda,Galletas,paquete,4.47,0.1,4.02,15,60.3,Transferencia,False,3,Sunday
+2024-03-03,Quito,Sierra,AKI,Azucar blanca,Endulzantes,libra,11.46,0.15,9.74,21,204.54,Efectivo,False,3,Sunday
+2024-03-03,Manta,Costa,Supermaxi,Leche UHT,Lacteos,litro,8.83,0.0,8.83,70,618.1,Transferencia,False,3,Sunday
+2024-03-03,Portoviejo,Costa,AKI,Queso fresco,Lacteos,libra,4.23,0.0,4.23,67,283.41,Transferencia,False,3,Sunday
+2024-03-03,Manta,Costa,TUTI,Yogurt natural,Lacteos,unidad,2.53,0.05,2.4,74,177.6,Tarjeta debito,False,3,Sunday
+2024-03-04,Cuenca,Sierra,TIA,Jabon de lavanderia,Limpieza,unidad,14.96,0.1,13.46,55,740.3,Tarjeta debito,False,3,Monday
+2024-03-04,Machala,Costa,TIA,Huevos blancos,Lacteos,docena,13.85,0.0,13.85,56,775.6,Tarjeta debito,False,3,Monday
+2024-03-04,Manta,Costa,AKI,Huevos blancos,Lacteos,docena,3.25,0.0,3.25,25,81.25,Transferencia,False,3,Monday
+2024-03-04,Cuenca,Sierra,TUTI,Aguacate hass,Frutas/Verduras,unidad,4.4,0.0,4.4,39,171.6,Tarjeta debito,False,3,Monday
+2024-03-04,Loja,Sierra,AKI,Detergente liquido,Limpieza,litro,14.62,0.15,12.43,68,845.24,Tarjeta credito,False,3,Monday
+2024-03-04,Guayaquil,Costa,TUTI,Queso fresco,Lacteos,libra,12.94,0.0,12.94,35,452.9,Efectivo,False,3,Monday
+2024-03-04,Portoviejo,Costa,TUTI,Huevos blancos,Lacteos,docena,0.91,0.05,0.86,40,34.4,Efectivo,False,3,Monday
+2024-03-04,Guayaquil,Costa,TIA,Cebolla blanca,Frutas/Verduras,libra,9.8,0.0,9.8,71,695.8,Transferencia,False,3,Monday
+2024-03-04,Loja,Sierra,AKI,Pan integral,Panaderia,unidad,2.83,0.1,2.55,75,191.25,Tarjeta debito,False,3,Monday
+2024-03-04,Cuenca,Sierra,Supermaxi,Arroz superior,Granos,libra,13.85,0.0,13.85,36,498.6,Efectivo,False,3,Monday
+2024-03-05,Machala,Costa,AKI,Papa chaucha,Frutas/Verduras,libra,9.28,0.15,7.89,27,213.03,Efectivo,False,3,Tuesday
+2024-03-05,Loja,Sierra,Supermaxi,Cafe instantaneo,Bebidas,frasco,14.12,0.0,14.12,9,127.08,Tarjeta credito,False,3,Tuesday
+2024-03-05,Cuenca,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,14.57,0.1,13.11,74,970.14,Tarjeta credito,False,3,Tuesday
+2024-03-05,Cuenca,Sierra,Supermaxi,Cafe instantaneo,Bebidas,frasco,14.49,0.15,12.32,21,258.72,Tarjeta credito,False,3,Tuesday
+2024-03-05,Manta,Costa,TIA,Pan de molde,Panaderia,unidad,9.95,0.0,9.95,43,427.85,Tarjeta credito,False,3,Tuesday
+2024-03-05,Machala,Costa,AKI,Yogurt natural,Lacteos,unidad,4.2,0.0,4.2,15,63.0,Efectivo,False,3,Tuesday
+2024-03-05,Ambato,Sierra,TIA,Platano verde,Frutas/Verduras,libra,13.88,0.1,12.49,55,686.95,Tarjeta credito,False,3,Tuesday
+2024-03-05,Cuenca,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,2.0,0.0,2.0,46,92.0,Transferencia,False,3,Tuesday
+2024-03-05,Portoviejo,Costa,TIA,Huevos blancos,Lacteos,docena,14.33,0.05,13.61,38,517.18,Tarjeta debito,False,3,Tuesday
+2024-03-05,Portoviejo,Costa,TIA,Cebolla blanca,Frutas/Verduras,libra,1.63,0.0,1.63,55,89.65,Transferencia,False,3,Tuesday
+2024-03-05,Guayaquil,Costa,AKI,Atun enlatado,Enlatados,unidad,14.05,0.0,14.05,74,1039.7,Tarjeta debito,False,3,Tuesday
+2024-03-05,Cuenca,Sierra,TUTI,Queso fresco,Lacteos,libra,1.62,0.1,1.46,17,24.82,Efectivo,False,3,Tuesday
+2024-03-05,Portoviejo,Costa,Supermaxi,Agua mineral,Bebidas,botella,8.65,0.0,8.65,25,216.25,Efectivo,False,3,Tuesday
+2024-03-05,Guayaquil,Costa,AKI,Azucar blanca,Endulzantes,libra,5.95,0.0,5.95,67,398.65,Efectivo,False,3,Tuesday
+2024-03-05,Quito,Sierra,Supermaxi,Yogurt natural,Lacteos,unidad,4.65,0.15,3.95,56,221.2,Transferencia,False,3,Tuesday
+2024-03-05,Ambato,Sierra,TUTI,Papel higienico,Limpieza,paquete,5.15,0.0,5.15,39,200.85,Transferencia,False,3,Tuesday
+2024-03-05,Loja,Sierra,Supermaxi,Yogurt natural,Lacteos,unidad,11.42,0.0,11.42,78,890.76,Efectivo,False,3,Tuesday
+2024-03-06,Quito,Sierra,AKI,Papa chaucha,Frutas/Verduras,libra,5.11,0.15,4.34,14,60.76,Tarjeta debito,False,3,Wednesday
+2024-03-06,Cuenca,Sierra,Supermaxi,Cerveza Pilsener,Bebidas,botella,12.54,0.0,12.54,18,225.72,Efectivo,False,3,Wednesday
+2024-03-06,Manta,Costa,AKI,Papa chaucha,Frutas/Verduras,libra,10.3,0.05,9.79,30,293.7,Transferencia,False,3,Wednesday
+2024-03-06,Manta,Costa,TUTI,Shampoo,Cuidado personal,unidad,6.51,0.1,5.86,37,216.82,Transferencia,False,3,Wednesday
+2024-03-06,Machala,Costa,TIA,Platano verde,Frutas/Verduras,libra,12.34,0.0,12.34,52,641.68,Transferencia,False,3,Wednesday
+2024-03-06,Quito,Sierra,Supermaxi,Arroz superior,Granos,libra,13.68,0.1,12.31,66,812.46,Tarjeta debito,False,3,Wednesday
+2024-03-06,Quito,Sierra,TIA,Jabon de lavanderia,Limpieza,unidad,13.47,0.1,12.12,43,521.16,Tarjeta debito,False,3,Wednesday
+2024-03-06,Guayaquil,Costa,AKI,Shampoo,Cuidado personal,unidad,12.06,0.0,12.06,12,144.72,Tarjeta credito,False,3,Wednesday
+2024-03-06,Loja,Sierra,TIA,Papel higienico,Limpieza,paquete,3.35,0.0,3.35,9,30.15,Efectivo,False,3,Wednesday
+2024-03-06,Manta,Costa,TIA,Detergente liquido,Limpieza,litro,8.1,0.0,8.1,54,437.4,Tarjeta debito,False,3,Wednesday
+2024-03-06,Ambato,Sierra,TIA,Azucar blanca,Endulzantes,libra,5.08,0.15,4.32,44,190.08,Transferencia,False,3,Wednesday
+2024-03-06,Machala,Costa,TIA,Papel higienico,Limpieza,paquete,7.57,0.0,7.57,67,507.19,Transferencia,False,3,Wednesday
+2024-03-07,Quito,Sierra,Supermaxi,Aguacate hass,Frutas/Verduras,unidad,7.01,0.05,6.66,29,193.14,Tarjeta credito,False,3,Thursday
+2024-03-07,Manta,Costa,TIA,Cloro,Limpieza,litro,6.92,0.0,6.92,6,41.52,Efectivo,False,3,Thursday
+2024-03-07,Quito,Sierra,TUTI,Galletas de soda,Galletas,paquete,14.67,0.0,14.67,12,176.04,Tarjeta credito,False,3,Thursday
+2024-03-07,Loja,Sierra,TUTI,Papa chaucha,Frutas/Verduras,libra,8.53,0.05,8.1,54,437.4,Transferencia,False,3,Thursday
+2024-03-07,Cuenca,Sierra,AKI,Azucar blanca,Endulzantes,libra,1.85,0.1,1.67,34,56.78,Transferencia,False,3,Thursday
+2024-03-07,Portoviejo,Costa,AKI,Papa chaucha,Frutas/Verduras,libra,3.3,0.05,3.13,43,134.59,Transferencia,False,3,Thursday
+2024-03-07,Manta,Costa,AKI,Aguacate hass,Frutas/Verduras,unidad,7.23,0.0,7.23,6,43.38,Transferencia,False,3,Thursday
+2024-03-07,Quito,Sierra,AKI,Shampoo,Cuidado personal,unidad,7.13,0.05,6.77,17,115.09,Tarjeta credito,False,3,Thursday
+2024-03-07,Cuenca,Sierra,TIA,Arroz superior,Granos,libra,2.88,0.0,2.88,49,141.12,Tarjeta credito,False,3,Thursday
+2024-03-07,Manta,Costa,AKI,Yogurt natural,Lacteos,unidad,3.94,0.0,3.94,23,90.62,Tarjeta debito,False,3,Thursday
+2024-03-07,Cuenca,Sierra,Supermaxi,Atun enlatado,Enlatados,unidad,2.68,0.0,2.68,31,83.08,Efectivo,False,3,Thursday
+2024-03-07,Cuenca,Sierra,TIA,Papel higienico,Limpieza,paquete,13.51,0.0,13.51,60,810.6,Transferencia,False,3,Thursday
+2024-03-07,Manta,Costa,TIA,Azucar blanca,Endulzantes,libra,6.38,0.1,5.74,32,183.68,Transferencia,False,3,Thursday
+2024-03-07,Guayaquil,Costa,TUTI,Tomate riñon,Frutas/Verduras,libra,13.59,0.05,12.91,36,464.76,Tarjeta debito,False,3,Thursday
+2024-03-07,Loja,Sierra,TUTI,Aguacate hass,Frutas/Verduras,unidad,2.07,0.15,1.76,30,52.8,Transferencia,False,3,Thursday
+2024-03-07,Portoviejo,Costa,TUTI,Cebolla blanca,Frutas/Verduras,libra,5.96,0.0,5.96,11,65.56,Tarjeta debito,False,3,Thursday
+2024-03-08,Machala,Costa,TIA,Huevos blancos,Lacteos,docena,2.34,0.1,2.11,58,122.38,Efectivo,False,3,Friday
+2024-03-08,Cuenca,Sierra,TUTI,Papel higienico,Limpieza,paquete,5.43,0.15,4.62,66,304.92,Tarjeta credito,False,3,Friday
+2024-03-08,Quito,Sierra,AKI,Papel higienico,Limpieza,paquete,15.29,0.1,13.76,53,729.28,Tarjeta credito,False,3,Friday
+2024-03-08,Machala,Costa,TUTI,Arroz superior,Granos,libra,12.61,0.0,12.61,75,945.75,Transferencia,False,3,Friday
+2024-03-08,Cuenca,Sierra,TUTI,Pasta de dientes,Cuidado personal,unidad,13.01,0.0,13.01,44,572.44,Tarjeta debito,False,3,Friday
+2024-03-08,Guayaquil,Costa,Supermaxi,Queso fresco,Lacteos,libra,2.63,0.15,2.24,64,143.36,Tarjeta credito,False,3,Friday
+2024-03-08,Ambato,Sierra,Supermaxi,Atun enlatado,Enlatados,unidad,9.75,0.0,9.75,14,136.5,Efectivo,False,3,Friday
+2024-03-08,Loja,Sierra,TIA,Huevos blancos,Lacteos,docena,6.08,0.05,5.78,64,369.92,Tarjeta credito,False,3,Friday
+2024-03-08,Machala,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,9.58,0.0,9.58,21,201.18,Tarjeta debito,False,3,Friday
+2024-03-08,Machala,Costa,AKI,Azucar blanca,Endulzantes,libra,7.11,0.0,7.11,71,504.81,Tarjeta credito,False,3,Friday
+2024-03-09,Loja,Sierra,Supermaxi,Pan integral,Panaderia,unidad,10.68,0.0,10.68,15,160.2,Tarjeta debito,False,3,Saturday
+2024-03-09,Quito,Sierra,TUTI,Leche UHT,Lacteos,litro,10.89,0.0,10.89,62,675.18,Tarjeta credito,False,3,Saturday
+2024-03-09,Portoviejo,Costa,TIA,Cafe instantaneo,Bebidas,frasco,2.11,0.1,1.9,68,129.2,Efectivo,False,3,Saturday
+2024-03-09,Ambato,Sierra,AKI,Azucar blanca,Endulzantes,libra,11.03,0.1,9.93,33,327.69,Transferencia,False,3,Saturday
+2024-03-09,Machala,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,13.05,0.0,13.05,62,809.1,Transferencia,False,3,Saturday
+2024-03-09,Cuenca,Sierra,TUTI,Galletas de soda,Galletas,paquete,5.1,0.0,5.1,76,387.6,Efectivo,False,3,Saturday
+2024-03-09,Guayaquil,Costa,AKI,Pasta de dientes,Cuidado personal,unidad,13.99,0.0,13.99,22,307.78,Tarjeta debito,False,3,Saturday
+2024-03-09,Manta,Costa,TIA,Aceite de girasol,Aceites,litro,1.37,0.0,1.37,24,32.88,Efectivo,False,3,Saturday
+2024-03-09,Guayaquil,Costa,TIA,Queso fresco,Lacteos,libra,12.0,0.0,12.0,13,156.0,Tarjeta debito,False,3,Saturday
+2024-03-09,Guayaquil,Costa,TUTI,Leche UHT,Lacteos,litro,7.99,0.0,7.99,9,71.91,Efectivo,False,3,Saturday
+2024-03-09,Portoviejo,Costa,TUTI,Jabon de lavanderia,Limpieza,unidad,14.94,0.15,12.7,71,901.7,Tarjeta credito,False,3,Saturday
+2024-03-09,Loja,Sierra,TUTI,Tomate riñon,Frutas/Verduras,libra,12.69,0.0,12.69,21,266.49,Efectivo,False,3,Saturday
+2024-03-09,Cuenca,Sierra,Supermaxi,Cerveza Pilsener,Bebidas,botella,6.63,0.05,6.3,67,422.1,Tarjeta debito,False,3,Saturday
+2024-03-09,Loja,Sierra,TUTI,Jabon de lavanderia,Limpieza,unidad,4.85,0.0,4.85,28,135.8,Transferencia,False,3,Saturday
+2024-03-09,Guayaquil,Costa,AKI,Pasta de dientes,Cuidado personal,unidad,10.14,0.0,10.14,48,486.72,Efectivo,False,3,Saturday
+2024-03-09,Quito,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,10.75,0.0,10.75,34,365.5,Efectivo,False,3,Saturday
+2024-03-09,Manta,Costa,Supermaxi,Cerveza Pilsener,Bebidas,botella,10.68,0.15,9.08,65,590.2,Tarjeta debito,False,3,Saturday
+2024-03-09,Machala,Costa,AKI,Yogurt natural,Lacteos,unidad,7.86,0.1,7.07,70,494.9,Transferencia,False,3,Saturday
+2024-03-09,Manta,Costa,Supermaxi,Platano verde,Frutas/Verduras,libra,1.02,0.0,1.02,11,11.22,Tarjeta debito,False,3,Saturday
+2024-03-10,Manta,Costa,TIA,Galletas de soda,Galletas,paquete,11.52,0.0,11.52,61,702.72,Tarjeta debito,False,3,Sunday
+2024-03-10,Cuenca,Sierra,TIA,Pasta de dientes,Cuidado personal,unidad,9.18,0.15,7.8,26,202.8,Tarjeta credito,False,3,Sunday
+2024-03-10,Manta,Costa,Supermaxi,Aceite de girasol,Aceites,litro,14.34,0.05,13.62,67,912.54,Efectivo,False,3,Sunday
+2024-03-10,Ambato,Sierra,TIA,Gaseosa Coca-Cola,Bebidas,botella,8.5,0.1,7.65,74,566.1,Transferencia,False,3,Sunday
+2024-03-10,Machala,Costa,Supermaxi,Detergente liquido,Limpieza,litro,3.25,0.0,3.25,28,91.0,Tarjeta credito,False,3,Sunday
+2024-03-10,Loja,Sierra,TIA,Detergente liquido,Limpieza,litro,2.12,0.15,1.8,24,43.2,Efectivo,False,3,Sunday
+2024-03-10,Ambato,Sierra,AKI,Aceite de girasol,Aceites,litro,4.63,0.05,4.4,61,268.4,Tarjeta credito,False,3,Sunday
+2024-03-10,Manta,Costa,AKI,Azucar blanca,Endulzantes,libra,13.03,0.05,12.38,64,792.32,Tarjeta credito,False,3,Sunday
+2024-03-10,Cuenca,Sierra,TUTI,Gaseosa Coca-Cola,Bebidas,botella,12.63,0.0,12.63,68,858.84,Tarjeta credito,False,3,Sunday
+2024-03-10,Machala,Costa,TUTI,Atun enlatado,Enlatados,unidad,2.72,0.05,2.58,25,64.5,Efectivo,False,3,Sunday
+2024-03-10,Portoviejo,Costa,Supermaxi,Detergente liquido,Limpieza,litro,8.25,0.15,7.01,58,406.58,Efectivo,False,3,Sunday
+2024-03-11,Manta,Costa,Supermaxi,Tomate riñon,Frutas/Verduras,libra,8.19,0.0,8.19,72,589.68,Transferencia,False,3,Monday
+2024-03-11,Portoviejo,Costa,AKI,Detergente liquido,Limpieza,litro,11.73,0.0,11.73,67,785.91,Efectivo,False,3,Monday
+2024-03-11,Loja,Sierra,AKI,Galletas de soda,Galletas,paquete,9.16,0.0,9.16,5,45.8,Tarjeta credito,False,3,Monday
+2024-03-11,Quito,Sierra,TIA,Pan integral,Panaderia,unidad,7.15,0.0,7.15,45,321.75,Efectivo,False,3,Monday
+2024-03-11,Machala,Costa,TUTI,Huevos blancos,Lacteos,docena,0.92,0.1,0.83,40,33.2,Tarjeta debito,False,3,Monday
+2024-03-11,Ambato,Sierra,TUTI,Agua mineral,Bebidas,botella,8.42,0.05,8.0,38,304.0,Transferencia,False,3,Monday
+2024-03-11,Cuenca,Sierra,TIA,Cerveza Pilsener,Bebidas,botella,2.33,0.0,2.33,79,184.07,Tarjeta credito,False,3,Monday
+2024-03-11,Loja,Sierra,TIA,Shampoo,Cuidado personal,unidad,2.92,0.05,2.77,28,77.56,Transferencia,False,3,Monday
+2024-03-11,Cuenca,Sierra,Supermaxi,Tomate riñon,Frutas/Verduras,libra,14.04,0.15,11.93,45,536.85,Tarjeta credito,False,3,Monday
+2024-03-11,Manta,Costa,TUTI,Atun enlatado,Enlatados,unidad,14.63,0.1,13.17,57,750.69,Tarjeta credito,False,3,Monday
+2024-03-11,Cuenca,Sierra,Supermaxi,Tomate riñon,Frutas/Verduras,libra,2.83,0.0,2.83,14,39.62,Efectivo,False,3,Monday
+2024-03-11,Portoviejo,Costa,Supermaxi,Azucar blanca,Endulzantes,libra,0.73,0.0,0.73,73,53.29,Transferencia,False,3,Monday
+2024-03-11,Guayaquil,Costa,Supermaxi,Pan integral,Panaderia,unidad,14.64,0.0,14.64,22,322.08,Efectivo,False,3,Monday
+2024-03-11,Machala,Costa,AKI,Azucar blanca,Endulzantes,libra,12.07,0.0,12.07,14,168.98,Transferencia,False,3,Monday
+2024-03-11,Loja,Sierra,TUTI,Aceite de girasol,Aceites,litro,8.1,0.05,7.69,68,522.92,Tarjeta debito,False,3,Monday
+2024-03-11,Quito,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,8.22,0.0,8.22,78,641.16,Tarjeta credito,False,3,Monday
+2024-03-11,Machala,Costa,TIA,Cebolla blanca,Frutas/Verduras,libra,4.47,0.15,3.8,69,262.2,Tarjeta credito,False,3,Monday
+2024-03-11,Manta,Costa,TIA,Pan de molde,Panaderia,unidad,11.69,0.0,11.69,40,467.6,Tarjeta debito,False,3,Monday
+2024-03-12,Guayaquil,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,1.18,0.0,1.18,40,47.2,Tarjeta credito,False,3,Tuesday
+2024-03-12,Cuenca,Sierra,AKI,Pasta de dientes,Cuidado personal,unidad,10.8,0.05,10.26,50,513.0,Transferencia,False,3,Tuesday
+2024-03-12,Guayaquil,Costa,TUTI,Cerveza Pilsener,Bebidas,botella,3.65,0.0,3.65,63,229.95,Efectivo,False,3,Tuesday
+2024-03-12,Manta,Costa,Supermaxi,Huevos blancos,Lacteos,docena,11.57,0.0,11.57,24,277.68,Transferencia,False,3,Tuesday
+2024-03-12,Guayaquil,Costa,AKI,Papel higienico,Limpieza,paquete,5.99,0.0,5.99,5,29.95,Tarjeta debito,False,3,Tuesday
+2024-03-12,Machala,Costa,TIA,Leche UHT,Lacteos,litro,14.91,0.05,14.16,20,283.2,Transferencia,False,3,Tuesday
+2024-03-12,Quito,Sierra,Supermaxi,Papa chaucha,Frutas/Verduras,libra,2.68,0.0,2.68,54,144.72,Transferencia,False,3,Tuesday
+2024-03-12,Manta,Costa,AKI,Yogurt natural,Lacteos,unidad,5.73,0.0,5.73,76,435.48,Tarjeta credito,False,3,Tuesday
+2024-03-12,Cuenca,Sierra,TUTI,Aceite de girasol,Aceites,litro,12.97,0.0,12.97,55,713.35,Tarjeta credito,False,3,Tuesday
+2024-03-12,Guayaquil,Costa,TUTI,Leche UHT,Lacteos,litro,7.29,0.0,7.29,76,554.04,Transferencia,False,3,Tuesday
+2024-03-12,Ambato,Sierra,TUTI,Yogurt natural,Lacteos,unidad,7.2,0.1,6.48,39,252.72,Tarjeta debito,False,3,Tuesday
+2024-03-12,Machala,Costa,TUTI,Queso fresco,Lacteos,libra,12.18,0.0,12.18,12,146.16,Transferencia,False,3,Tuesday
+2024-03-12,Quito,Sierra,AKI,Tomate riñon,Frutas/Verduras,libra,1.57,0.0,1.57,17,26.69,Transferencia,False,3,Tuesday
+2024-03-12,Loja,Sierra,Supermaxi,Cafe instantaneo,Bebidas,frasco,4.9,0.0,4.9,31,151.9,Efectivo,False,3,Tuesday
+2024-03-12,Machala,Costa,AKI,Arroz superior,Granos,libra,5.59,0.0,5.59,62,346.58,Efectivo,False,3,Tuesday
+2024-03-13,Ambato,Sierra,TIA,Tomate riñon,Frutas/Verduras,libra,14.62,0.0,14.62,64,935.68,Tarjeta debito,False,3,Wednesday
+2024-03-13,Machala,Costa,Supermaxi,Leche UHT,Lacteos,litro,7.57,0.1,6.81,19,129.39,Transferencia,False,3,Wednesday
+2024-03-13,Cuenca,Sierra,TUTI,Detergente liquido,Limpieza,litro,9.07,0.05,8.62,63,543.06,Transferencia,False,3,Wednesday
+2024-03-13,Cuenca,Sierra,AKI,Tomate riñon,Frutas/Verduras,libra,5.02,0.0,5.02,46,230.92,Efectivo,False,3,Wednesday
+2024-03-13,Cuenca,Sierra,Supermaxi,Cloro,Limpieza,litro,2.81,0.1,2.53,77,194.81,Tarjeta debito,False,3,Wednesday
+2024-03-13,Portoviejo,Costa,TIA,Aceite de girasol,Aceites,litro,5.85,0.1,5.26,42,220.92,Tarjeta credito,False,3,Wednesday
+2024-03-13,Machala,Costa,AKI,Cafe instantaneo,Bebidas,frasco,10.57,0.15,8.98,53,475.94,Transferencia,False,3,Wednesday
+2024-03-13,Ambato,Sierra,TUTI,Leche UHT,Lacteos,litro,7.37,0.0,7.37,19,140.03,Tarjeta debito,False,3,Wednesday
+2024-03-13,Loja,Sierra,TIA,Agua mineral,Bebidas,botella,11.64,0.0,11.64,47,547.08,Tarjeta debito,False,3,Wednesday
+2024-03-13,Machala,Costa,TUTI,Leche UHT,Lacteos,litro,8.08,0.05,7.68,42,322.56,Efectivo,False,3,Wednesday
+2024-03-14,Cuenca,Sierra,Supermaxi,Agua mineral,Bebidas,botella,5.05,0.0,5.05,32,161.6,Tarjeta credito,False,3,Thursday
+2024-03-14,Loja,Sierra,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,8.12,0.0,8.12,57,462.84,Efectivo,False,3,Thursday
+2024-03-14,Manta,Costa,AKI,Detergente liquido,Limpieza,litro,6.94,0.05,6.59,14,92.26,Tarjeta debito,False,3,Thursday
+2024-03-14,Ambato,Sierra,TUTI,Platano verde,Frutas/Verduras,libra,7.09,0.0,7.09,56,397.04,Efectivo,False,3,Thursday
+2024-03-14,Loja,Sierra,TIA,Arroz superior,Granos,libra,5.59,0.15,4.75,30,142.5,Tarjeta debito,False,3,Thursday
+2024-03-14,Loja,Sierra,AKI,Cerveza Pilsener,Bebidas,botella,3.24,0.05,3.08,5,15.4,Efectivo,False,3,Thursday
+2024-03-14,Machala,Costa,AKI,Aceite de girasol,Aceites,litro,0.68,0.1,0.61,72,43.92,Tarjeta debito,False,3,Thursday
+2024-03-14,Ambato,Sierra,TUTI,Jabon de lavanderia,Limpieza,unidad,9.37,0.0,9.37,18,168.66,Efectivo,False,3,Thursday
+2024-03-14,Ambato,Sierra,AKI,Papel higienico,Limpieza,paquete,6.46,0.0,6.46,74,478.04,Tarjeta credito,False,3,Thursday
+2024-03-14,Portoviejo,Costa,Supermaxi,Galletas de soda,Galletas,paquete,8.47,0.0,8.47,19,160.93,Efectivo,False,3,Thursday
+2024-03-14,Manta,Costa,TUTI,Jabon de lavanderia,Limpieza,unidad,3.01,0.0,3.01,14,42.14,Transferencia,False,3,Thursday
+2024-03-14,Machala,Costa,TIA,Pan integral,Panaderia,unidad,1.01,0.15,0.86,14,12.04,Tarjeta credito,False,3,Thursday
+2024-03-14,Guayaquil,Costa,TIA,Papel higienico,Limpieza,paquete,6.82,0.0,6.82,14,95.48,Efectivo,False,3,Thursday
+2024-03-14,Machala,Costa,TUTI,Cebolla blanca,Frutas/Verduras,libra,1.7,0.0,1.7,55,93.5,Transferencia,False,3,Thursday
+2024-03-14,Machala,Costa,Supermaxi,Queso fresco,Lacteos,libra,3.61,0.0,3.61,21,75.81,Transferencia,False,3,Thursday
+2024-03-14,Manta,Costa,AKI,Atun enlatado,Enlatados,unidad,2.17,0.15,1.84,40,73.6,Tarjeta debito,False,3,Thursday
+2024-03-14,Loja,Sierra,AKI,Aceite de girasol,Aceites,litro,3.14,0.0,3.14,53,166.42,Tarjeta debito,False,3,Thursday
+2024-03-14,Machala,Costa,TUTI,Detergente liquido,Limpieza,litro,11.54,0.0,11.54,26,300.04,Tarjeta debito,False,3,Thursday
+2024-03-14,Ambato,Sierra,TUTI,Arroz superior,Granos,libra,4.54,0.15,3.86,13,50.18,Efectivo,False,3,Thursday
+2024-03-14,Machala,Costa,Supermaxi,Azucar blanca,Endulzantes,libra,11.42,0.15,9.71,74,718.54,Tarjeta debito,False,3,Thursday
+2024-03-14,Quito,Sierra,Supermaxi,Galletas de soda,Galletas,paquete,11.82,0.05,11.23,55,617.65,Efectivo,False,3,Thursday
+2024-03-15,Loja,Sierra,AKI,Arroz superior,Granos,libra,12.34,0.0,12.34,32,394.88,Efectivo,False,3,Friday
+2024-03-15,Ambato,Sierra,AKI,Leche UHT,Lacteos,litro,11.33,0.0,11.33,59,668.47,Transferencia,False,3,Friday
+2024-03-15,Machala,Costa,TIA,Gaseosa Coca-Cola,Bebidas,botella,9.16,0.1,8.24,38,313.12,Tarjeta debito,False,3,Friday
+2024-03-15,Ambato,Sierra,Supermaxi,Cebolla blanca,Frutas/Verduras,libra,10.53,0.0,10.53,44,463.32,Tarjeta credito,False,3,Friday
+2024-03-15,Manta,Costa,TUTI,Aceite de girasol,Aceites,litro,11.13,0.0,11.13,18,200.34,Tarjeta credito,False,3,Friday
+2024-03-15,Guayaquil,Costa,TIA,Arroz superior,Granos,libra,9.15,0.0,9.15,76,695.4,Tarjeta credito,False,3,Friday
+2024-03-15,Quito,Sierra,AKI,Agua mineral,Bebidas,botella,5.03,0.0,5.03,60,301.8,Tarjeta credito,False,3,Friday
+2024-03-15,Quito,Sierra,TUTI,Arroz superior,Granos,libra,13.65,0.15,11.6,49,568.4,Efectivo,False,3,Friday
+2024-03-15,Portoviejo,Costa,Supermaxi,Yogurt natural,Lacteos,unidad,7.34,0.0,7.34,62,455.08,Tarjeta debito,False,3,Friday
+2024-03-15,Machala,Costa,AKI,Pan integral,Panaderia,unidad,1.39,0.05,1.32,65,85.8,Tarjeta debito,False,3,Friday
+2024-03-15,Guayaquil,Costa,TIA,Aguacate hass,Frutas/Verduras,unidad,9.53,0.1,8.58,13,111.54,Efectivo,False,3,Friday
+2024-03-15,Cuenca,Sierra,TUTI,Papel higienico,Limpieza,paquete,12.54,0.05,11.91,23,273.93,Tarjeta debito,False,3,Friday
