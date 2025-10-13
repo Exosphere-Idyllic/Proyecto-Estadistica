@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyScript Corregido</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.5.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.5.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+    <div class="card">
+        <div class="card-header">
+            <h1>PyScript + Bootstrap</h1>
+        </div>
+        <div class="card-body">
+            <div id="output" class="alert alert-info"></div>
+            <button id="btn-calcular" class="btn btn-primary" py-click="calcular()">Calcular</button>
+        </div>
+    </div>
+
+    <py-config>
+        packages = ["numpy", "pandas"]
+    </py-config>
+
+    <py-script>
+        from js import document, console
+        import numpy as np
+        import pandas as pd
+        
+        def calcular():
+            # Generar datos de ejemplo
+            data = np.random.randn(50, 3)
+            df = pd.DataFrame(data, columns=['A', 'B', 'C'])
+            
+            # Actualizar interfaz
+            output = document.getElementById("output")
+            output.innerHTML = f"""
+                <h4>Resultados:</h4>
+                <p>DataFrame de {len(df)} filas x {len(df.columns)} columnas</p>
+                <p>Medias: A={df['A'].mean():.2f}, B={df['B'].mean():.2f}, C={df['C'].mean():.2f}</p>
+                <div class='alert alert-success'>¡Cálculo completado!</div>
+            """
+        
+        # Inicializar
+        output = document.getElementById("output")
+        output.innerHTML = "<p>Listo para calcular...</p>"
+        print("PyScript inicializado correctamente")
+    </py-script>
+</body>
+</html>
